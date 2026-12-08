@@ -1,0 +1,43 @@
+MEME COIN LISTING — GITHUB + SUPABASE SETUP
+
+FILES
+- index.html: public website; reads approved listings only.
+- service.html: public coin submission form.
+- admin.html: direct admin URL; asks for one Admin Access Password (no Gmail login or Supabase admin role).
+- supabase_setup.sql: database and public RLS policies.
+- supabase/functions/admin-api/index.ts: private admin API Edge Function.
+- supabase/config.toml: disables Supabase JWT verification for this function because it performs its own password check.
+
+1) SUPABASE DATABASE
+Open Supabase Dashboard -> SQL Editor and run supabase_setup.sql.
+
+2) EDGE FUNCTION
+Install Supabase CLI, log in, link your Supabase project, then deploy from this package directory:
+  supabase functions deploy admin-api --no-verify-jwt
+
+3) SET SERVER SECRETS
+In Supabase Dashboard -> Edge Functions -> Secrets (or CLI), set:
+  ADMIN_ACCESS_PASSWORD = a long, unique password (at least 20 characters recommended)
+The platform provides SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY to Edge Functions. If your project does not expose them automatically, configure them as server-side secrets. NEVER put service-role key or ADMIN_ACCESS_PASSWORD in HTML or GitHub.
+
+4) CONFIGURE THE THREE HTML FILES
+In index.html, service.html, and admin.html replace:
+  YOUR_SUPABASE_PROJECT_URL
+  YOUR_SUPABASE_ANON_KEY
+with the project's Project URL and public anon/publishable key. The public key is intended for browser use; the service-role key is not.
+
+5) GITHUB PAGES
+Upload index.html, service.html, admin.html to the repository root. Keep the supabase folder in the repository for deployment reference; it is not served as a public website page. Enable GitHub Pages for the correct branch/root.
+
+6) ADMIN LINK
+https://memecoinlisting.github.io/memecoinlisting/admin.html
+Open the link and enter ADMIN_ACCESS_PASSWORD. The password is kept only in the current browser tab session and is sent over HTTPS to the Edge Function for each admin action.
+
+SECURITY NOTES
+- No Gmail login or app_metadata admin role is used.
+- Admin password is not embedded in the HTML.
+- Pending submissions are not publicly readable.
+- Public users can insert pending submissions but cannot update or approve them.
+- The Edge Function uses the server-only service-role key after checking the password.
+- Set a strong password and do not share it. Consider adding rate limiting/WAF protection before public production use.
+- Payment signatures are still manually reviewed; this setup does not independently verify on-chain payments.

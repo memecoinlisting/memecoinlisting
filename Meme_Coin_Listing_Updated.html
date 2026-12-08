@@ -1,0 +1,605 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0b0a">
+<meta name="description" content="Meme Coin Listing — discover approved meme coin projects, explore token details and follow community listings.">
+<title>Meme Coin Listing — Approved Meme Coin Directory</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src https: data:; connect-src https://api.coingecko.com https://api.alternative.me https://api.dexscreener.com https://api.geckoterminal.com; form-action 'none'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'">
+<meta name="referrer" content="no-referrer">
+<style>
+:root{--bg:#f6f8fc;--panel:#fff;--ink:#171d2b;--muted:#7b8496;--line:#e8ecf3;--blue:#3861fb;--green:#16a879;--red:#ea3943;--shadow:0 8px 28px #17233b0a}
+[data-theme="dark"]{--bg:#0b1220;--panel:#111b2d;--ink:#eef3ff;--muted:#94a0b5;--line:#25334a;--shadow:0 8px 28px #0003}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}button,input{font:inherit}button{cursor:pointer}.wrap{max-width:1280px;margin:auto;padding:0 26px}.topbar{height:72px;background:var(--panel);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}.topin{height:100%;display:flex;align-items:center;gap:30px}.brand{display:flex;align-items:center;gap:10px;font-weight:850;font-size:22px;letter-spacing:-.7px;white-space:nowrap}.logo{width:36px;height:36px;border-radius:12px;background:linear-gradient(135deg,#3c69ff,#18b78b);display:grid;place-items:center;color:white;font-weight:900;font-size:20px;box-shadow:0 5px 15px #3861fb44}.nav{display:flex;gap:26px;margin-left:24px;height:100%;align-items:center}.nav button,.tabs button{height:100%;border:0;background:none;color:var(--muted);font-weight:650;position:relative}.nav button.active{color:var(--ink)}.nav button.active:after{content:"";height:3px;background:var(--blue);position:absolute;bottom:0;left:0;right:0;border-radius:5px}.topactions{margin-left:auto;display:flex;align-items:center;gap:12px}.iconbtn{border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:12px;padding:9px 12px;font-size:17px}.searchbox{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--bg);padding:9px 12px;border-radius:12px;width:230px}.searchbox input{border:0;outline:0;background:transparent;color:var(--ink);width:100%;min-width:0}.hero{padding:27px 0 16px}.eyebrow{color:var(--muted);font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}.hero h1{font-size:30px;letter-spacing:-1px;margin:5px 0 3px}.sub{color:var(--muted)}.ticker{display:flex;gap:10px;overflow:auto;padding:12px 0 20px}.ticker span{white-space:nowrap;background:var(--panel);border:1px solid var(--line);padding:9px 13px;border-radius:12px;font-size:13px;color:var(--muted)}.ticker b{color:var(--ink);margin-left:5px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:8px 0 22px}.stat{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:17px 18px;box-shadow:var(--shadow)}.stat small{color:var(--muted);font-weight:600}.stat strong{display:block;font-size:23px;letter-spacing:-.6px;margin:4px 0}.change{font-size:13px;font-weight:700}.up{color:var(--green)!important}.down{color:var(--red)!important}.sectionhead{display:flex;align-items:center;justify-content:space-between;gap:15px;margin:25px 0 13px}.sectionhead h2{font-size:21px;margin:0;letter-spacing:-.5px}.muted{color:var(--muted)}.pill{background:var(--bg);border:1px solid var(--line);padding:7px 12px;border-radius:10px;color:var(--muted);font-size:13px}.tabs{display:flex;gap:23px;align-items:center;border-bottom:1px solid var(--line);height:48px}.tabs button{height:48px}.tabs button.active{color:var(--blue)}.tablebox{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow)}.tabletools{padding:14px 16px;display:flex;gap:9px;align-items:center;border-bottom:1px solid var(--line);flex-wrap:wrap}.tabletools button{border:1px solid var(--line);background:var(--panel);color:var(--muted);padding:8px 12px;border-radius:9px}.tabletools button.selected{background:#3861fb12;color:var(--blue);border-color:#3861fb55}.tablewrap{overflow-x:auto}table{width:100%;border-collapse:collapse;min-width:760px}th{text-align:right;color:var(--muted);font-size:12px;font-weight:650;padding:14px 16px;background:var(--panel);white-space:nowrap}td{text-align:right;padding:15px 16px;border-top:1px solid var(--line);white-space:nowrap;font-weight:600}th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}.rank{color:var(--muted);width:40px}.coin{display:flex;align-items:center;gap:11px;min-width:160px}.coin img{width:32px;height:32px;border-radius:50%}.coinname{font-weight:750}.symbol{font-size:12px;color:var(--muted);margin-left:6px}.spark{width:104px;height:34px}.star{border:0;background:none;color:#aab2c1;font-size:19px;padding:0 5px}.star.on{color:#f5b72e}.rowclick{cursor:pointer}.rowclick:hover{background:var(--bg)}.empty{text-align:center;padding:45px;color:var(--muted)}.footer{padding:35px 0 45px;color:var(--muted);font-size:13px;text-align:center}.notice{font-size:12px;color:var(--muted);margin-top:10px}.modal{position:fixed;inset:0;background:#08101dcc;display:none;align-items:center;justify-content:center;padding:18px;z-index:30}.modal.show{display:flex}.modalcard{width:min(680px,100%);max-height:86vh;overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 25px 80px #0005}.modalhead{display:flex;justify-content:space-between;align-items:center}.modalhead h2{margin:0}.close{border:0;background:var(--bg);color:var(--ink);border-radius:10px;padding:8px 12px}.detailprice{font-size:29px;font-weight:850;margin:15px 0 0}.periods{display:flex;gap:7px;flex-wrap:wrap;margin:15px 0}.periods button{border:1px solid var(--line);background:var(--panel);color:var(--muted);padding:7px 12px;border-radius:8px}.periods button.active{background:#3861fb;color:white;border-color:#3861fb}.chart{width:100%;height:190px;display:block}.detailgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}.detailgrid div{min-width:0;overflow-wrap:anywhere}.detailgrid small{font-size:11px}.detailgrid b{font-size:13px;line-height:1.4}.detailgrid div{background:var(--bg);padding:12px;border-radius:11px}.detailgrid small{display:block;color:var(--muted)}.detailgrid b{display:block;margin-top:5px}.loading{padding:30px;text-align:center;color:var(--muted)}.mobilemenu{display:none}
+@media(max-width:850px){.wrap{padding:0 16px}.nav{gap:15px;margin-left:0}.searchbox{width:175px}.stats{grid-template-columns:repeat(2,1fr)}.hero h1{font-size:26px}}
+@media(max-width:620px){.topbar{height:62px}.topin{gap:12px}.brand{font-size:19px}.logo{width:32px;height:32px}.nav{display:none}.searchbox{width:38px;padding:9px;justify-content:center}.searchbox input{display:none}.topactions{gap:7px}.hero{padding-top:22px}.hero h1{font-size:25px}.stats{gap:9px}.stat{padding:13px}.stat strong{font-size:19px}.sectionhead h2{font-size:19px}.ticker{padding-bottom:12px}.detailgrid{grid-template-columns:repeat(2,1fr)}.modalcard{padding:16px}.chart{height:210px}}
+
+.api-panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;margin:16px 0;box-shadow:var(--shadow)}
+.api-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.api-status{display:flex;align-items:center;gap:8px;font-weight:700;font-size:13px}
+.dot{width:9px;height:9px;border-radius:50%;background:#e0a12b;display:inline-block}.dot.ok{background:#16a879}.dot.bad{background:#ea3943}
+.api-controls{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.api-controls input{flex:1;min-width:190px;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);padding:10px}
+.api-controls button,.submit-btn{border:0;border-radius:9px;background:var(--blue);color:#fff;padding:10px 14px;font-weight:700}.api-help{font-size:12px;color:var(--muted);margin-top:9px}
+.submit-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.submit-grid input,.submit-grid textarea{width:100%;padding:11px;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);outline:none}.submit-grid textarea{grid-column:1/-1;min-height:75px;resize:vertical}
+.submit-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px}.submission-list{margin-top:14px;display:grid;gap:8px}.submission{padding:11px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font-size:13px}
+@media(max-width:620px){.modal{padding:10px}.modalcard{width:100%;max-height:82vh;padding:13px;border-radius:16px}.detailprice{font-size:26px}.chart{height:170px}.detailgrid{gap:7px}.detailgrid div{padding:9px}.submit-grid{grid-template-columns:1fr}.submit-grid textarea{grid-column:auto}.api-controls input{min-width:100%}}
+
+
+/* Meme Coin Listing Community Hub additions */
+.community-wrap{margin:24px 0;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(250px,.8fr);gap:14px}
+.community-card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:var(--shadow);min-width:0}
+.community-card h2,.community-card h3{margin:0 0 12px;letter-spacing:-.4px}
+.community-tabs{display:flex;gap:8px;overflow:auto;padding:2px 0 12px}
+.community-tabs button{white-space:nowrap;border:1px solid var(--line);background:var(--bg);color:var(--muted);padding:8px 11px;border-radius:9px}
+.community-tabs button.active{background:#3861fb14;color:var(--blue);border-color:#3861fb55}
+.post-compose{display:flex;gap:9px;margin:10px 0 14px}
+.post-compose input{flex:1;min-width:0;border:1px solid var(--line);border-radius:10px;padding:11px;background:var(--bg);color:var(--ink)}
+.post-compose button,.small-primary{border:0;background:var(--blue);color:white;border-radius:9px;padding:9px 13px;font-weight:700}
+.post{padding:12px 0;border-top:1px solid var(--line)}
+.post-meta{display:flex;justify-content:space-between;gap:10px;color:var(--muted);font-size:12px}
+.post p{margin:7px 0 9px;line-height:1.5;overflow-wrap:anywhere}
+.post-actions{display:flex;gap:8px;flex-wrap:wrap}
+.post-actions button{border:1px solid var(--line);background:var(--bg);color:var(--muted);border-radius:8px;padding:6px 9px;font-size:12px}
+.community-list{display:grid;gap:9px}
+.community-coin{display:flex;align-items:center;gap:10px;padding:10px;border:1px solid var(--line);border-radius:11px}
+.community-coin .avatar{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:#3861fb18;color:var(--blue);font-weight:800}
+.community-coin .coin-info{flex:1;min-width:0}.community-coin small{display:block;color:var(--muted)}
+.community-coin button{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;padding:6px 9px}
+.feature-chips{display:flex;gap:7px;flex-wrap:wrap}
+.feature-chips span{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:6px 10px;font-size:12px;color:var(--muted)}
+.page-panel{display:none;margin:20px 0}.page-panel.active{display:block}body.special-view main>.hero,body.special-view main>#ticker,body.special-view main>.stats,body.special-view main>.sectionhead,body.special-view main>.tabs,body.special-view main>.tablebox,body.special-view main>.notice,body.special-view main>.api-panel,body.special-view main>.community-card,body.special-view main>.community-wrap,body.special-view main>.footer{display:none!important}
+.submit-hero{background:linear-gradient(120deg,#1d3fa8,#3269ef);color:white;border-radius:18px;padding:20px;margin-bottom:14px}
+.submit-hero h2{margin:0 0 5px}.submit-hero p{margin:0;color:#e1eaff;font-size:13px}
+.admin-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}
+.admin-stat{background:var(--bg);padding:12px;border-radius:10px}.admin-stat small{display:block;color:var(--muted)}.admin-stat b{font-size:22px}
+.admin-actions{display:flex;gap:7px;flex-wrap:wrap}.admin-actions button{border:0;border-radius:8px;padding:7px 10px;font-weight:700}
+.approve{background:#16a87918;color:#16a879}.reject{background:#ea394318;color:#ea3943}
+.admin-table{width:100%;border-collapse:collapse;min-width:650px}.admin-table th,.admin-table td{text-align:left;padding:10px;border-bottom:1px solid var(--line);font-size:13px}
+#adminPanel{scroll-margin-top:80px}
+@media(max-width:800px){.community-wrap{grid-template-columns:1fr}}
+@media(max-width:620px){.admin-grid{grid-template-columns:repeat(2,1fr)}.post-compose{flex-direction:column}.submit-hero{padding:16px}}
+
+
+/* CoinVote-inspired MemeRush dark/gold responsive skin */
+:root{--bg:#0d0d0c;--panel:#141412;--ink:#f4f1e9;--muted:#92918a;--line:#292820;--blue:#e9bd4f;--green:#2fc58b;--red:#ef5964;--shadow:0 8px 30px #0007}
+[data-theme="dark"]{--bg:#0d0d0c;--panel:#141412;--ink:#f4f1e9;--muted:#92918a;--line:#292820;--shadow:0 8px 30px #0007}
+body{background:var(--bg);color:var(--ink)}.topbar{height:76px;background:#10100f;border-color:#292820}.wrap{max-width:1160px;padding-left:22px;padding-right:22px}.topin{gap:22px}.brand{font-size:25px;letter-spacing:-1px}.brand>span{color:#e9bd4f!important}.logo{border-radius:50%;background:linear-gradient(145deg,#f5d46b,#b78321);color:#19150b;box-shadow:0 0 18px #e9bd4f35}.nav{gap:17px;margin-left:5px}.nav button{font-size:13px}.nav button.active:after{background:#e9bd4f}.nav button.active{color:#f2cf72}.searchbox{border-radius:30px;background:#1a1a17;border-color:#343126}.iconbtn{border-radius:50%;background:#1a1a17;border-color:#343126}.hero{padding:25px 0 8px}.eyebrow{color:#c6a44b}.hero h1{font-size:27px;letter-spacing:-.6px}.ticker span,.stat,.community-card,.tablebox,.api-panel{background:#141412;border-color:#292820;box-shadow:none;border-radius:13px}.stat{padding:15px}.stat strong{color:#f5d16c}.sectionhead{margin:22px 0 12px}.sectionhead h2{font-size:20px}.pill{background:#1a1915;border-color:#393323;color:#e6c66f;border-radius:20px}.tabs{gap:19px;border-color:#292820}.tabs button.active{color:#edc65f}.tabletools{background:#141412;border-color:#292820}.tabletools button{background:#1a1915;border-color:#393323;color:#c4bfae;border-radius:20px}.tabletools button.selected{background:#e9bd4f20;color:#f0cb64;border-color:#9c792b}.tablebox{overflow:hidden}table{min-width:760px}th{background:#141412;color:#aaa79c}td{border-color:#292820}.coin img{border:1px solid #3b3628}.rowclick:hover{background:#1b1a16}.star{color:#b5a36c}.star.on{color:#f4cb58}.footer{border-top:1px solid #292820}.modalcard{background:#141412;border-color:#393323}.close,.periods button{background:#1a1915;border-color:#393323;color:#e7d9ae}.periods button.active,.submit-btn,.post-compose button,.small-primary{background:#e9bd4f;color:#17130a;border-color:#e9bd4f}.submit-grid input,.submit-grid textarea,.api-controls input,.post-compose input{background:#10100e;border-color:#343126;color:#f4f1e9}.community-card{padding:15px}.community-coin{border-color:#302d23;background:#11110f}.community-coin .avatar{background:#e9bd4f!important;color:#17130a!important}.community-tabs button{background:#1a1915;border-color:#393323;color:#b9b3a4}.community-tabs button.active{background:#e9bd4f20;color:#f1cd69;border-color:#9c792b}.post{border-color:#292820}.post-actions button{background:#1a1915;border-color:#393323;color:#d6c99e}.admin-stat{background:#1a1915;border-color:#393323}.feature-chips span{background:#1b1a16;border-color:#393323;color:#e5c56e}
+/* coin listing rows and mobile bottom navigation */
+.market-shortcuts{display:flex;gap:9px;overflow:auto;padding:8px 0 15px;scrollbar-width:none}.market-shortcuts button{white-space:nowrap;border:1px solid #403925;background:#191812;color:#e8c76a;border-radius:22px;padding:9px 14px;font-weight:700;font-size:13px}.market-shortcuts button.active{background:#e9bd4f;color:#17130a}.newly-listed{display:grid;gap:0;background:#141412;border:1px solid #292820;border-radius:14px;overflow:hidden}.newly-listed .community-coin{border:0;border-bottom:1px solid #292820;border-radius:0;padding:13px 15px}.newly-listed .community-coin:last-child{border-bottom:0}.newly-listed .avatar{width:42px;height:42px;flex:0 0 42px}.newly-listed .coin-meta{flex:1;min-width:0}.newly-listed .coin-meta b{display:block}.newly-listed .coin-meta small{color:var(--muted)}.newly-listed .coin-actions{display:flex;align-items:center;gap:8px}.coin-actions button{width:42px;height:42px;border-radius:12px;border:1px solid #51452a;background:#211e14;color:#eac55d;font-size:17px}.coin-actions button.vote{background:#edc75e;color:#17130a;border-color:#edc75e}.coin-actions button:active{transform:scale(.96)}.mobile-bottom{display:none}
+@media(max-width:760px){.wrap{padding-left:14px;padding-right:14px}.topbar{height:65px}.topin{gap:10px}.brand{font-size:21px}.logo{width:32px;height:32px}.nav{display:none}.searchbox{width:40px;padding:9px;justify-content:center}.searchbox input{display:none}.topactions{gap:6px}.hero{padding-top:18px}.hero h1{font-size:23px}.stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.stat{padding:12px}.stat small{font-size:11px}.stat strong{font-size:18px}.sectionhead h2{font-size:18px}.tabs{gap:14px;overflow:auto}.tabs button{white-space:nowrap;font-size:13px}.tablebox{border-radius:11px}.mobile-bottom{position:fixed;display:flex;z-index:25;bottom:0;left:0;right:0;height:68px;background:#11110f;border-top:1px solid #343126;justify-content:space-around;align-items:center;padding-bottom:env(safe-area-inset-bottom)}.mobile-bottom button{background:none;border:0;color:#aaa69a;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:10px;font-weight:650}.mobile-bottom button span{font-size:20px}.mobile-bottom button.active{color:#edc65f}body{padding-bottom:78px}.newly-listed .community-coin{padding:11px}.newly-listed .avatar{width:38px;height:38px;flex-basis:38px}.coin-actions button{width:37px;height:37px}.community-wrap{grid-template-columns:1fr}}
+
+
+#coinForm .submit-grid select{width:100%;padding:11px;border:1px solid var(--line);border-radius:9px;background:#10100e;color:var(--ink);outline:none}
+#coinForm .submit-grid textarea{grid-column:1/-1}
+#coinForm input[type=checkbox]{accent-color:#e9bd4f}
+@media(max-width:620px){#coinForm .submit-grid textarea{grid-column:auto}#coinForm #listingWallet{font-size:12px}}
+
+/* Functional light theme palette (dark remains the default skin) */
+[data-theme="light"]{--bg:#f5f6f8;--panel:#ffffff;--ink:#191919;--muted:#687080;--line:#e2e5e9;--blue:#9b741c;--green:#12845d;--red:#d94350;--shadow:0 8px 28px #17233b0a}
+[data-theme="light"] .topbar{background:#fff;border-color:#e2e5e9}
+[data-theme="light"] .logo{background:linear-gradient(145deg,#f5d46b,#b78321);color:#19150b}
+[data-theme="light"] .searchbox,[data-theme="light"] .iconbtn,[data-theme="light"] .tabletools button,[data-theme="light"] .periods button,[data-theme="light"] .close,[data-theme="light"] .community-tabs button,[data-theme="light"] .post-actions button{background:#fff;border-color:#e2e5e9;color:#4f5662}
+[data-theme="light"] .ticker span,[data-theme="light"] .stat,[data-theme="light"] .community-card,[data-theme="light"] .tablebox,[data-theme="light"] .api-panel,[data-theme="light"] .newly-listed{background:#fff;border-color:#e2e5e9}
+[data-theme="light"] th{background:#fff;color:#687080}
+[data-theme="light"] td{border-color:#e2e5e9}
+[data-theme="light"] .rowclick:hover{background:#f5f6f8}
+[data-theme="light"] .submit-grid input,[data-theme="light"] .submit-grid textarea,[data-theme="light"] .api-controls input,[data-theme="light"] .post-compose input{background:#fff;border-color:#d9dde4;color:#191919}
+[data-theme="light"] .community-coin,[data-theme="light"] .admin-stat,[data-theme="light"] .feature-chips span{background:#f7f8fa;border-color:#e2e5e9;color:#555}
+[data-theme="light"] .search-overlay{background:#f5f6f8f7}
+[data-theme="light"] .search-head{background:#f5f6f8}
+[data-theme="light"] .search-head input,[data-theme="light"] .search-result{background:#fff;border-color:#e2e5e9;color:#191919}
+[data-theme="light"] .mobile-bottom{background:#fff;border-color:#e2e5e9}
+[data-theme="light"] .mobile-bottom button{color:#687080}
+[data-theme="light"] .mobile-bottom button.active{color:#9b741c}
+
+/* Focused mobile fixes and requested interactions */
+.mobile-bottom button{min-width:0;flex:1;padding:4px 0}
+.mobile-bottom button span{line-height:1.15}
+.post-compose{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;flex-wrap:wrap}
+.post-compose input{grid-column:1/-1;width:100%}
+.post-media-tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 12px}
+.post-media-tools label{display:inline-flex;align-items:center;gap:7px;border:1px solid #51452a;background:#1a1915;color:#e8c76a;border-radius:10px;padding:9px 12px;cursor:pointer;font-weight:650}
+.post-media-tools input{display:none}
+.post-preview{display:none;max-width:100%;max-height:190px;border-radius:10px;margin:8px 0 12px;border:1px solid var(--line)}
+.post-image{display:block;width:auto;max-width:100%;max-height:360px;object-fit:contain;border-radius:12px;margin:10px 0}
+.search-overlay{position:fixed;inset:0;background:#0d0d0cf7;z-index:60;display:none;overflow:auto;padding:20px 16px}
+.search-overlay.show{display:block}.search-inner{max-width:760px;margin:0 auto}.search-head{display:flex;gap:10px;align-items:center;position:sticky;top:0;background:#0d0d0c;padding:8px 0 14px}
+.search-head input{flex:1;min-width:0;background:#191812;border:1px solid #51452a;color:#f4f1e9;border-radius:13px;padding:13px 15px;outline:none}
+.search-head button,.search-result{border:1px solid #393323;background:#171612;color:#f4f1e9;border-radius:12px;padding:12px}
+.search-result{display:flex;width:100%;align-items:center;gap:12px;text-align:left;margin:8px 0}
+.search-result img{width:38px;height:38px;object-fit:cover;border-radius:50%}.search-result small{display:block;color:var(--muted)}
+.menu-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.menu-links button{border:1px solid #393323;background:#191812;color:#e8c76a;border-radius:12px;padding:14px;text-align:left}
+.account-note{border:1px solid #51452a;background:#211d12;color:#e8d7a7;border-radius:12px;padding:14px}.account-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.account-actions button{border:1px solid #51452a;background:#1a1915;color:#e8c76a;border-radius:10px;padding:11px 18px;font-weight:700}.account-actions button.primary{background:#e9bd4f;color:#17130a;border-color:#e9bd4f}
+@media(max-width:760px){
+ .tablewrap{overflow:visible} .tablebox table{width:100%;min-width:0;table-layout:fixed}
+ .tablebox thead{display:none}.tablebox tbody{display:grid;gap:0}
+ .tablebox tbody tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.15fr) 34px;align-items:center;border-top:1px solid #292820;padding:9px 10px;min-width:0;gap:2px}
+ .tablebox tbody td{display:block;min-width:0;white-space:normal;text-align:left;padding:7px 5px;border:0;font-size:13px;overflow-wrap:anywhere}
+ .tablebox tbody td:first-child{display:none}
+ .tablebox tbody td:nth-child(2){grid-column:1/-1;padding:9px 5px 8px;border-bottom:1px solid #292820;margin-bottom:3px}
+ .tablebox tbody td:nth-child(3)::before{content:'Price';display:block;color:var(--muted);font-size:10px;margin-bottom:3px}
+ .tablebox tbody td:nth-child(4)::before{content:'24h %';display:block;color:var(--muted);font-size:10px;margin-bottom:3px}
+ .tablebox tbody td:nth-child(5)::before{content:'7d trend';display:block;color:var(--muted);font-size:10px;margin-bottom:3px}
+ .tablebox tbody td:nth-child(6),.tablebox tbody td:nth-child(7){display:none}.tablebox tbody td:nth-child(8){display:block;grid-column:4;grid-row:2;align-self:center;padding:0}
+ .tablebox .coin{min-width:0}.tablebox .coin img{width:34px;height:34px;flex:0 0 34px}.tablebox .coinname{overflow-wrap:anywhere}
+ .tablebox .spark{width:100%;max-width:120px;height:32px;display:block}
+ .searchbox{display:none}.mobile-bottom{height:70px}
+}
+@media(max-width:390px){.mobile-bottom button{font-size:9px}.mobile-bottom button span{font-size:18px}.tablebox tbody tr{padding-left:7px;padding-right:7px}}
+
+
+.search-result{width:100%;display:flex;align-items:center;gap:12px;text-align:left;padding:12px;background:transparent;border:0;border-bottom:1px solid var(--line);color:var(--ink)}.search-result img{width:34px;height:34px;border-radius:50%;object-fit:cover}.search-result span{display:grid;gap:3px}.search-result small{color:var(--muted)}#detailLinks{margin-top:12px}.detailgrid a{color:#e9bd4f}.tabs{overflow-x:auto;white-space:nowrap}
+.tabletools #rankbtn{font-weight:750}.tabletools #sortcap{margin-left:auto}.tabletools #refresh{white-space:nowrap}.account-actions button{border-radius:10px;padding:12px 16px;font-weight:700}.search-result{width:100%;text-align:left}.modalcard .detailgrid{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:620px){.tabletools #sortcap{margin-left:0}.tabletools{gap:7px}.tabletools button{padding:8px 10px;font-size:12px}}
+
+/* Live multi-source meme coin discovery */
+.discovery-panel{margin:18px 0 24px;background:linear-gradient(145deg,#17160f,#11110f);border:1px solid #494027;border-radius:17px;padding:17px;box-shadow:0 12px 34px #0004}
+.discovery-head{display:flex;align-items:center;justify-content:space-between;gap:12px}.discovery-kicker{font-size:10px;letter-spacing:.16em;font-weight:850;color:#e9bd4f}.discovery-head h2{font-size:22px;margin:4px 0}.discovery-head p{margin:0;color:#aaa596;font-size:12px}.discovery-refresh{border:1px solid #6c592b;background:#282315;color:#f0ce70;border-radius:22px;padding:9px 13px;font-weight:750}
+.discovery-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:15px 0}.discovery-stats div{background:#201e17;border:1px solid #383223;border-radius:10px;padding:9px}.discovery-stats small{display:block;color:#aaa596;font-size:10px}.discovery-stats b{display:block;color:#f3d276;font-size:17px;margin-top:2px}
+.discovery-tabs{display:flex;gap:7px;overflow-x:auto;padding:2px 0 12px;scrollbar-width:thin}.discovery-tabs button{flex:0 0 auto;border:1px solid #3c3626;background:#1b1a15;color:#c8c0a9;border-radius:20px;padding:8px 12px;font-size:12px;font-weight:750}.discovery-tabs button.active{background:#e9bd4f;color:#17130a;border-color:#e9bd4f}
+.discovery-sort{display:flex;align-items:center;justify-content:space-between;gap:8px;border-top:1px solid #343023;padding:12px 0;color:#aaa596;font-size:11px}.discovery-sort select{background:#201e17;color:#e8d7a8;border:1px solid #48402c;border-radius:9px;padding:7px;font-size:11px;max-width:155px}
+.discovery-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.discovery-card{min-width:0;background:#1a1914;border:1px solid #353023;border-radius:12px;padding:11px}.discovery-token{display:flex;align-items:center;gap:9px;min-width:0}.discovery-token img,.disc-avatar{width:36px;height:36px;flex:0 0 36px;border-radius:50%;object-fit:cover;background:#3b321d;display:grid;place-items:center;color:#f2ce6c;font-weight:850}.discovery-token b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13px}.discovery-token small{display:block;color:#aaa596;font-size:10px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.disc-score{margin-left:auto;flex:0 0 auto;color:#f3d276;font-size:11px;font-weight:850}.disc-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin:11px 0 8px}.disc-metrics div{background:#12120f;border-radius:7px;padding:7px;min-width:0}.disc-metrics small{display:block;color:#898577;font-size:9px}.disc-metrics b{display:block;font-size:11px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.disc-positive{color:#2fc58b}.disc-negative{color:#ef5964}.disc-tags{display:flex;gap:5px;flex-wrap:wrap;align-items:center}.disc-tag{font-size:9px;color:#d7c17f;border:1px solid #4a4028;border-radius:20px;padding:4px 7px}.disc-links{display:flex;gap:6px;margin-top:9px}.disc-links a{font-size:10px;text-decoration:none;color:#17130a;background:#e9bd4f;border-radius:7px;padding:6px 8px;font-weight:800}.disc-links a.secondary{background:#28251b;color:#e9ce82;border:1px solid #49402a}.discovery-loading,.discovery-empty{padding:25px 10px;text-align:center;color:#aaa596;font-size:12px;grid-column:1/-1}.discovery-foot{border-top:1px solid #343023;margin-top:12px;padding-top:10px;color:#8f8a7d;font-size:10px;line-height:1.5}
+[data-theme="light"] .discovery-panel{background:#fff;border-color:#e2d6b7}[data-theme="light"] .discovery-head p,[data-theme="light"] .discovery-sort,[data-theme="light"] .discovery-stats small,[data-theme="light"] .discovery-token small{color:#687080}[data-theme="light"] .discovery-stats div,[data-theme="light"] .discovery-card{background:#f7f6f1;border-color:#e5ddc9}[data-theme="light"] .discovery-tabs button,[data-theme="light"] .discovery-sort select{background:#f7f6f1;color:#4c4638;border-color:#e5ddc9}[data-theme="light"] .disc-metrics div{background:#eeede7}[data-theme="light"] .discovery-foot{color:#687080}
+@media(max-width:620px){.discovery-panel{padding:12px;margin:14px 0}.discovery-head h2{font-size:19px}.discovery-stats{grid-template-columns:repeat(2,1fr)}.discovery-cards{grid-template-columns:1fr}.discovery-card{padding:10px}.discovery-sort{align-items:flex-start;flex-direction:column}.discovery-sort select{max-width:100%;width:100%}}
+
+body.special-view main>.explore-home{display:none!important}.explore-tabs{margin:14px 0 10px;position:sticky;top:76px;z-index:5;background:var(--bg)}@media(max-width:760px){.explore-tabs{top:65px}}
+.faq details{border-top:1px solid var(--line);padding:12px 0}.faq summary{cursor:pointer;font-weight:700}.faq p,.faq li{color:var(--muted);font-size:13px;line-height:1.65}.faq ol{padding-left:20px;margin:8px 0 0}
+
+/* Professional polish */
+[data-theme="dark"]{--bg:#0a0c10;--panel:#11151b;--ink:#eef1f6;--muted:#8a93a3;--line:#222831;--shadow:0 6px 24px #0006}
+[data-theme="dark"] .topbar,[data-theme="dark"] .mobile-bottom{background:#0d1015;border-color:var(--line)}
+[data-theme="dark"] .discovery-panel{background:var(--panel);border-color:var(--line);box-shadow:var(--shadow)}
+[data-theme="dark"] .discovery-card,[data-theme="dark"] .discovery-stats div,[data-theme="dark"] .menu-links button,[data-theme="dark"] .account-note,[data-theme="dark"] .account-actions button,[data-theme="dark"] .discovery-tabs button,[data-theme="dark"] .search-result{background:#161b22;border-color:var(--line)}
+[data-theme="dark"] .account-note{color:var(--ink)}
+[data-theme="dark"] .discovery-tabs button{color:var(--muted)}
+[data-theme="dark"] .discovery-tabs button.active,[data-theme="dark"] .account-actions button.primary{background:#e9bd4f;color:#15110a;border-color:#e9bd4f}
+[data-theme="dark"] .search-overlay{background:#0a0c10f7}[data-theme="dark"] .search-head{background:#0a0c10}
+body{-webkit-font-smoothing:antialiased}h1,h2,h3{letter-spacing:-.02em}
+.stat strong,td,.disc-metrics b,.detailprice{font-variant-numeric:tabular-nums}
+.stat{border-radius:14px}.stat small{font-size:11px;text-transform:uppercase;letter-spacing:.05em}
+.sectionhead h2{font-size:20px}.explore-home>.sectionhead{flex-wrap:wrap}.explore-home>.sectionhead .pill{padding:7px 11px;font-size:12px}
+.discovery-tabs{scrollbar-width:none}.discovery-tabs::-webkit-scrollbar{display:none}
+.brandname{font-weight:850;letter-spacing:-.04em}.brandname em{font-style:normal;color:#e9bd4f}
+#walletBtn{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:700}#walletBtn.on{color:#2fc58b;border-color:#2fc58b66}
+.site-links a.pill{text-decoration:none;color:var(--ink)}
+@media(max-width:760px){#walletBtn .wl-t{display:none}#walletBtn.on .wl-t{display:inline}}
+@media(max-width:620px){.explore-home>.sectionhead{flex-direction:column;align-items:flex-start}}
+
+/* Professional refinements and side navigation */
+.brand{font-size:21px;letter-spacing:-.7px}.brandname em{color:#e9bd4f}
+#drawerOpen{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:12px}
+.side-drawer-backdrop{position:fixed;inset:0;background:#0009;z-index:80;opacity:0;visibility:hidden;transition:.22s}
+.side-drawer-backdrop.open{opacity:1;visibility:visible}
+.side-drawer{position:absolute;right:0;top:0;height:100%;width:min(340px,88vw);background:var(--panel);border-left:1px solid var(--line);padding:20px;display:flex;flex-direction:column;gap:9px;transform:translateX(100%);transition:transform .22s;overflow:auto}
+.side-drawer-backdrop.open .side-drawer{transform:translateX(0)}
+.drawer-head{display:flex;align-items:center;justify-content:space-between;padding-bottom:16px;margin-bottom:8px;border-bottom:1px solid var(--line);font-size:18px}
+.drawer-head em{font-style:normal;color:#e9bd4f}
+.side-drawer>button{border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:13px 14px;border-radius:11px;text-align:left;font-weight:700}
+.drawer-social{margin-top:auto;padding-top:18px;border-top:1px solid var(--line);display:grid;gap:10px}
+.coin-banner{display:block;width:100%;max-height:190px;object-fit:cover;border-radius:12px;margin:12px 0;border:1px solid var(--line)}
+.about-content{line-height:1.75}.about-content h3{margin-top:18px}.about-content p{color:var(--muted)}
+.mobile-bottom{display:none!important}body{padding-bottom:0!important}
+@media(max-width:760px){.topbar{height:65px}.topactions{margin-left:auto}#drawerOpen{width:38px;height:38px}.brand{font-size:18px}.searchbox{display:none}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap topin">
+ <div class="brand"><div class="logo">M</div><b class="brandname">Meme Coin <em>Listing</em></b></div>
+ <nav class="nav"><button class="active" data-nav="overview">Markets</button><button data-nav="community">Community</button><button data-nav="submit">Submit a Coin</button><button data-nav="about">About</button></nav>
+ <div class="topactions"><label class="searchbox">⌕ <input id="search" placeholder="Search coins..."></label><button class="iconbtn" id="searchOpen" aria-label="Search coins">⌕</button><button class="iconbtn" id="drawerOpen" aria-label="Open navigation menu">☰</button><button class="iconbtn" id="walletBtn" type="button" aria-label="Wallet"><span class="wl-i">◈</span><span class="wl-t">Connect</span></button><button class="iconbtn" id="theme" title="Toggle theme">☾</button></div>
+</div></header>
+<main class="wrap">
+<section class="hero"><div class="eyebrow">Discover · Vote · Track</div><h1>Discover Approved Meme Coins</h1><div class="sub">Discover emerging meme coins, review token details and follow new community listings.</div></section>
+<div class="ticker" id="ticker"><span>Market data <b>Loading...</b></span></div>
+<section class="stats">
+ <div class="stat"><small>Global Crypto Market Cap</small><strong id="globalcap">—</strong><span class="change" id="globalchange">Loading market data</span></div>
+ <div class="stat"><small>24h Trading Volume</small><strong id="volume">—</strong><span class="muted">Across tracked markets</span></div>
+ <div class="stat"><small>BTC Dominance</small><strong id="dominance">—</strong><span class="muted">Bitcoin share of market</span></div>
+ <div class="stat"><small>Fear &amp; Greed Index</small><strong id="fear">—</strong><span class="muted" id="fearlabel">Sentiment index</span></div>
+</section>
+
+<div class="explore-home">
+<div class="sectionhead"><h2>Explore Meme Coins</h2><div style="display:flex;gap:7px;flex-wrap:wrap"><button class="pill" data-go="new">✦ New Coins</button><button class="pill" data-go="listings">☰ Listing</button><button class="pill" id="openSubmit">＋ Submit Coin</button><button class="pill" data-go="submit">✔ Apply</button></div></div>
+<div class="discovery-tabs explore-tabs" id="exploreTabs"><button class="active" data-explore="hot">🔥 Hot</button><button data-explore="new">🆕 New Pairs</button><button data-explore="gainers">🚀 Gainers</button><button data-explore="volume">📊 Volume</button><button data-explore="top">🏆 Top Market Cap</button><button data-explore="watchlist">★ Watchlist</button><button data-explore="listings">✦ Approved Listings</button></div>
+<section class="discovery-panel" id="liveDiscovery">
+ <div class="discovery-head"><div><div class="discovery-kicker">LIVE ON-CHAIN SCANNER</div><h2>Live DEX Scanner</h2><p>Fresh launches, rising volume and fast-moving tokens across major DEX feeds.</p></div><button id="discoveryRefresh" class="discovery-refresh">↻ Refresh</button></div>
+ <div class="discovery-stats"><div><small>Tokens tracked</small><b id="discTracked">—</b></div><div><small>New pools</small><b id="discNew">—</b></div><div><small>Volume leaders</small><b id="discVolume">—</b></div><div><small>Last scan</small><b id="discUpdated">—</b></div></div>
+  <div class="discovery-sort"><span id="discoverySummary">Scanning live DEX markets…</span><div style="display:flex;gap:6px;flex-wrap:wrap"><select id="discoverySource"><option value="">All sources</option><option value="pump">Pump.fun</option><option value="raydium">Raydium</option><option value="dex">DexScreener</option><option value="gecko">GeckoTerminal</option></select><select id="discoverySort"><option value="score">MemeRush Score</option><option value="volume">24h Volume</option><option value="change">24h Change</option><option value="age">Newest first</option><option value="liquidity">Liquidity</option><option value="mcap">Market Cap</option></select></div></div>
+ <div id="discoveryCards" class="discovery-cards"><div class="discovery-loading">Connecting to live token feeds…</div></div>
+ <div class="discovery-foot">Signals are ranked from recent volume, price change, liquidity, transactions and pool age. A high score is not a prediction or guarantee. Always verify liquidity, holders and contract risk.</div>
+</section>
+<div id="marketView" hidden><div class="sectionhead"><h2 id="listtitle">Top Meme Coins</h2><span class="pill" id="updated" hidden></span></div>
+<div class="discovery-tabs" id="phaseTabs"><button class="active" data-phase="1">Phase 1 · #1–100</button><button data-phase="2">Phase 2 · #101–200</button><button data-phase="3">Phase 3 · #201–300</button><button data-phase="4">Phase 4 · #301–400</button></div>
+<section class="tablebox">
+ <div class="tabletools"><button id="sortcap">Market Cap ↓</button><button id="refresh">↻ Refresh Data</button><span class="muted" style="margin-left:auto;font-size:12px" id="count">—</span></div>
+ <div class="tablewrap"><table><thead><tr><th>#</th><th>Name</th><th>Price</th><th>24h %</th><th>7d trend</th><th>Market Cap</th><th>Volume(24h)</th><th>★</th></tr></thead><tbody id="coins"><tr><td colspan="8" class="loading">Loading live cryptocurrency data…</td></tr></tbody></table></div>
+</section>
+<div class="notice">Live market data is provided by CoinGecko. All meme coin submissions are reviewed before publication.</div></div>
+<div class="api-top" style="margin:16px 0"><div class="api-status"><span class="dot" id="apiDot"></span><span id="apiStatus">Checking connection</span></div><span class="api-help" id="apiMessage" style="margin:0">Connecting to CoinGecko…</span></div>
+<div id="newCoinStrip" hidden></div>
+</div>
+
+<section class="page-panel" id="submitPage">
+ <div class="submit-hero"><h2>Submit a Meme Coin</h2><p>Provide the essential project information and listing payment details. Every submission is reviewed before publication.</p></div>
+ <div class="api-panel">
+  <div class="sectionhead" style="margin:0 0 12px"><h2>Project Information</h2><span class="pill">Manual review</span></div>
+  <form id="coinForm">
+   <div class="submit-grid">
+    <input name="name" required maxlength="60" placeholder="Coin name *">
+    <input name="symbol" required maxlength="15" placeholder="Ticker symbol *">
+    <select name="network" required>
+     <option value="">Select blockchain *</option><option>Solana</option><option>Ethereum</option><option>BNB Chain</option><option>Polygon</option><option>Base</option><option>Arbitrum</option><option>Avalanche</option><option>Tron</option><option>Sui</option><option>TON</option>
+    </select>
+    <input name="contract" required maxlength="160" placeholder="Token contract / mint address *">
+    <input name="website" type="url" placeholder="Official website URL">
+    <input name="logo" type="url" placeholder="Logo image URL"><input name="banner" type="url" placeholder="Banner image URL"><input name="chartUrl" type="url" placeholder="Price chart URL (optional)">
+    <input name="twitter" type="url" placeholder="X / Twitter URL">
+    <input name="telegram" type="url" placeholder="Telegram URL">
+    <input name="discord" type="url" placeholder="Discord invite / server URL">
+    <input name="tags" maxlength="120" placeholder="Tags (e.g. Dog, Cat, AI)">
+    <input name="totalSupply" maxlength="40" placeholder="Total token supply / amount (optional)"><input name="price" inputmode="decimal" placeholder="Token price in USD (optional)"><input name="marketCap" inputmode="decimal" placeholder="Market cap USD (optional)"><input name="volume" inputmode="decimal" placeholder="24h trading volume USD (optional)"><input name="change24h" inputmode="decimal" placeholder="24h price change % (optional)"><textarea name="description" maxlength="1000" placeholder="About this project / short description"></textarea>
+   </div>
+   <div class="sectionhead" style="margin:20px 0 12px"><h2>Listing Payment</h2><span class="pill">Fixed fee · $1 USD</span></div>
+   <div class="api-panel" style="margin:0 0 14px">
+    <div class="api-help" style="margin:0 0 8px"><b>Fixed listing fee: $1 USD equivalent.</b> No amount entry is required. Choose one accepted asset and send the equivalent of exactly $1 USD on Solana mainnet.</div>
+    <div class="submit-grid">
+     <select name="asset" required>
+      <option value="">Choose payment asset *</option>
+      <option value="SOL">SOL — Solana</option>
+      <option value="USDC-SOL">USDC — Solana</option>
+      <option value="USDT-SOL">USDT — Solana</option>
+     </select>
+     <input name="txid" required maxlength="150" placeholder="Solana transaction signature / ID *" style="grid-column:1/-1">
+    </div>
+    <div class="api-help" style="margin-top:12px"><b>Receiving wallet · Solana</b></div>
+    <div id="listingWallet" style="font-weight:750;overflow-wrap:anywhere;padding:10px 0;color:var(--ink)">7uPfzLPViWxt18UsmMsFHSjgv8erCyo8GLNCHCb8fUr9</div>
+    <button type="button" class="pill" id="copyListingWallet">Copy wallet address</button>
+    <div class="api-help" style="margin-top:14px;line-height:1.65">
+     <b>How to pay</b><ol style="padding-left:20px;margin:7px 0"><li>Select SOL, USDC (Solana) or USDT (Solana).</li><li>Send the $1 USD equivalent to the receiving wallet shown above. For USDC/USDT, use the Solana network only.</li><li>Wait for the transaction to confirm on Solana.</li><li>Copy the transaction signature from your wallet or Solana explorer and paste it in the transaction field.</li><li>Submit your project for review. An administrator will verify the transaction and review the project before publication.</li></ol>
+     <b>Important:</b> Sending payment does not guarantee approval. Do not send tokens on another network or to another address. Never submit a transaction from a different payment. The payment is not automatically verified; approval happens only after manual on-chain checks.
+    </div>
+   </div>
+   <label class="api-help" style="display:flex;gap:9px;align-items:flex-start;margin:12px 0"><input type="checkbox" name="confirm" required style="width:auto;margin-top:3px"> I confirm the project details are accurate and understand that payment does not guarantee listing approval.</label>
+   <div class="submit-actions"><button class="submit-btn" type="submit">Submit for Review</button><span class="api-help" id="submitMessage">Required fields are marked with *.</span></div>
+  </form>
+ </div>
+ <div class="api-panel">
+  <div class="sectionhead" style="margin:0 0 12px"><h2>Listed Coins</h2><span class="pill" id="listedCount">0</span></div>
+  <div id="submitListedCoins" class="community-list"></div>
+  <div id="submitPending" style="margin-top:14px"></div>
+  <div class="sectionhead" style="margin:18px 0 8px"><h2 style="font-size:17px">Approved Meme Coins</h2><button class="pill" data-go="listings">View approved listings →</button></div>
+  <div id="submitSuggest"></div>
+ </div>
+</section>
+<section class="page-panel" id="communityPage">
+ <div class="sectionhead"><h2>Meme Coin Listing Community</h2><span class="pill">Community hub</span></div>
+ <div class="community-wrap">
+  <div class="community-card">
+   <h3>Community Feed</h3>
+   <div class="community-tabs"><button class="active" data-feed="latest">Latest</button><button data-feed="top">Top posts</button><button data-feed="mine">My posts</button></div>
+   <div class="account-note" id="postGate" style="margin-bottom:12px">Connect your wallet to post in the community. <button class="pill" type="button" data-wallet-connect style="margin-top:8px">Connect Wallet</button></div><form id="postForm" class="post-compose"><input id="postText" maxlength="500" placeholder="Share a crypto update or project news..."><div class="post-media-tools"><label for="postImage">▧ Add image</label><input id="postImage" type="file" accept="image/*"><span class="api-help" id="postImageName">Optional · JPG, PNG, WEBP</span></div><button type="submit">Post</button></form><img id="postPreview" class="post-preview" alt="Selected post image preview">
+   <div id="communityFeed"></div>
+  </div>
+  <div class="community-card">
+   <h3>Community Rankings</h3>
+   <div class="feature-chips"><span>Top Voted</span><span>New Listings</span><span>Trending</span><span>Best New</span><span>Gainers 24h</span><span>Meme Coins</span></div>
+   <div style="height:14px"></div><h3>Popular New Coins</h3><div id="communityCoinList" class="community-list"></div>
+   <div style="height:14px"></div><h3>Explore</h3><div class="feature-chips"><span>Presales</span><span>Airdrops</span><span>ICO Calendar</span><span>Events</span><span>DeFi</span><span>AI</span><span>Gaming</span><span>Solana</span><span>BNB Chain</span></div>
+  </div>
+ </div>
+</section>
+<section class="page-panel" id="accountPage"><div class="sectionhead"><h2>Account</h2></div>
+<div class="community-card"><p class="account-note">Connect your Solana wallet to post and vote in the community. No password or email: we only read your public address and never ask for your seed phrase.</p><div class="account-actions"><button class="primary" type="button" id="walletConnect">Connect Wallet</button><button type="button" id="walletDisconnect" hidden>Disconnect</button></div><div class="api-help" id="accountMessage">Not connected.</div><div id="accountProfile" class="api-help"></div></div>
+<div class="community-card" style="margin-top:12px"><h3>Your activity on this device</h3><div class="admin-grid"><div class="admin-stat"><small>Watchlist</small><b id="actWatch">0</b></div><div class="admin-stat"><small>Posts</small><b id="actPosts">0</b></div><div class="admin-stat"><small>Submissions</small><b id="actSubs">0</b></div></div><div class="api-help">Guest data is stored in this browser only. Clearing browser data will remove it.</div></div>
+<div class="community-card faq" style="margin-top:12px"><h3>What your wallet gives you</h3><details open><summary>Post and vote in the community</summary><p>Posting is free, but requires a connected wallet.</p></details><details><summary>Posts tied to your address</summary><p>Your posts show a shortened wallet address instead of an anonymous name.</p></details><details><summary>Track your coin listings <span class="pill">Planned</span></summary><p>See whether each submission is pending, approved or rejected.</p></details><details><summary>Price alerts <span class="pill">Planned</span></summary><p>Get notified when a coin moves.</p></details></div>
+<div class="community-card" style="margin-top:12px"><h3>Privacy &amp; security</h3><p class="api-help" style="line-height:1.65">Connecting only shares your public wallet address. It does not give MemeRush access to your funds, and you approve every connection in your wallet. MemeRush will never ask for your wallet seed phrase, private keys or any payment other than the listing fee shown on the List page.</p></div></section>
+<section class="page-panel" id="aboutPage"><div class="sectionhead"><h2>About Meme Coin Listing</h2><span class="pill">Independent discovery platform</span></div><div class="community-card about-content"><h3>Discover community-listed meme coins</h3><p>Meme Coin Listing helps visitors discover meme coin projects submitted by their communities. A project is displayed in the Approved Listings directory only after an administrator reviews and approves its submission.</p><h3>How listings work</h3><p>Project owners submit token details and a listing payment reference. Submissions remain pending until an administrator completes the required review. A payment reference alone does not mean a project is approved.</p><h3>Research before you participate</h3><p>Token prices and liquidity can change quickly. Check the contract address, liquidity, token distribution and official project channels independently. A listing is not an endorsement or guarantee of safety.</p><p class="notice">Meme Coin Listing is an independent information platform and does not provide investment advice.</p></div></section>
+<section class="page-panel" id="menuPage"><div class="sectionhead"><h2>Menu</h2></div>
+<div class="community-card"><div class="menu-links"><button data-menu-go="overview">⌂ Explore</button><button data-menu-go="community">Community Hub</button><button data-menu-go="submit">Add a Coin</button><button data-menu-go="watchlist">Watchlist</button><button data-menu-go="account">Wallet / Account</button></div></div></div>
+<div class="community-card" style="margin-top:12px"><h3>Settings</h3><button class="pill" id="menuTheme" type="button">◐ Switch light / dark theme</button></div>
+<div class="community-card" style="margin-top:12px"><h3>Contact &amp; Community</h3><div class="site-links" style="display:flex;gap:8px;flex-wrap:wrap"></div></div>
+<div class="community-card faq" style="margin-top:12px"><h3>Learn &amp; Stay Safe</h3>
+<details><summary>How to check a meme coin before buying</summary><ol><li>Check liquidity, and whether it is locked or burned.</li><li>Look at holder distribution: if a few wallets own most of the supply, price can be dumped.</li><li>Check the contract: mint and freeze authority (Solana) or honeypot / tax risks (EVM chains).</li><li>Verify the contract address from the project's official website. Fake tokens often copy real names.</li><li>Never share your seed phrase or private key. MemeRush will never ask for it.</li><li>Only risk money you can afford to lose.</li></ol></details>
+<details><summary>How the MemeRush Score works</summary><p>The score (0–99) ranks tokens by recent trading volume, liquidity, 24h price momentum, number of trades and pool age. It helps you screen the market quickly. It is not a prediction, a rating of safety or a guarantee.</p></details>
+<details><summary>How listing a coin works</summary><p>Submit the project details, send the fixed $1 USD equivalent listing fee on Solana, and paste the transaction signature. Every project is reviewed manually before publication. Payment does not guarantee approval.</p></details>
+<details><summary>Where our data comes from</summary><p>Market data for the top meme coins comes from CoinGecko. Live DEX pairs come from DexScreener and GeckoTerminal. The Fear &amp; Greed index comes from Alternative.me. Data refreshes periodically and is not tick-by-tick, so prices may lag.</p></details>
+<details><summary>Disclaimer</summary><p>MemeRush is an independent discovery platform. Everything shown is for information only and is not financial or investment advice. Meme coins are highly volatile and you can lose your entire investment. Always do your own research.</p></details>
+</div></section>
+
+<footer class="footer"><div class="site-links" style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:12px"></div>© 2026 Meme Coin Listing · Independent meme coin discovery platform · Data provided by CoinGecko<br>Market data is informational only and is not investment advice.</footer>
+</main>
+
+<div class="side-drawer-backdrop" id="drawerBackdrop"><aside class="side-drawer" aria-label="Site navigation"><div class="drawer-head"><b>Meme Coin <em>Listing</em></b><button id="drawerClose" class="close" type="button">✕</button></div><button data-nav="overview">⌂ &nbsp; Markets Overview</button><button data-go="listings">✦ &nbsp; Approved Listings</button><button data-explore="hot">🔥 &nbsp; Trending Markets</button><button data-nav="community">☷ &nbsp; Community</button><button data-nav="submit">＋ &nbsp; Submit a Coin</button><button data-nav="account">♙ &nbsp; Account / Wallet</button><button data-nav="about">ⓘ &nbsp; About</button><button id="drawerTheme" type="button">◐ &nbsp; Appearance</button><div class="drawer-social"><b>Official channels</b><div class="site-links"></div></div></aside></div>
+<div class="search-overlay" id="searchOverlay"><div class="search-inner"><div class="search-head"><input id="fullSearch" type="search" placeholder="Search by coin name, ticker or contract address..."><button id="closeSearch" type="button">Close</button></div><div class="muted" id="searchHint">Search live market coins and approved community listings.</div><div id="searchResults"></div></div></div>
+<div class="modal" id="modal"><div class="modalcard">
+ <div class="modalhead"><div id="detailname"></div><button class="close" id="close">✕</button></div>
+ <div class="detailprice" id="detailprice">—</div><div id="detailchange" class="change"></div>
+ <div class="periods"><button class="active" data-days="1">24H</button><button data-days="7">7D</button><button data-days="30">30D</button><button data-days="90">90D</button><button data-days="365">1Y</button></div>
+ <canvas class="chart" id="detailchart"></canvas>
+ <div class="detailgrid" id="detailstats"></div>
+ <div id="detailLinks" class="detailgrid"></div>
+ <p class="notice">Historical chart data is loaded from CoinGecko. If the free public API is rate-limited, please try again later.</p>
+</div></div>
+<script>
+const API='https://api.coingecko.com/api/v3';
+const CACHE_KEY='memerush_market_cache_v1', API_KEY_STORE='memerush_cg_demo_key';let lastGlobalFetch=0,lastFearFetch=0,activeGeckoCoin=null;
+const $=s=>document.querySelector(s);let coins=[],activeTab='all',activeCoin=null,days=1,sortAsc=false;
+const money=n=>n==null?'—':n>=1e12?'$'+(n/1e12).toFixed(2)+'T':n>=1e9?'$'+(n/1e9).toFixed(2)+'B':n>=1e6?'$'+(n/1e6).toFixed(2)+'M':n>=1?'$'+n.toLocaleString('en-US',{maximumFractionDigits:2}):'$'+n.toFixed(6);
+const price=n=>n==null?'—':n>=1?'$'+n.toLocaleString('en-US',{maximumFractionDigits:2}):'$'+n.toPrecision(4);
+const pct=n=>n==null?'—':(n>=0?'▲ ':'▼ ')+Math.abs(n).toFixed(2)+'%';
+const cls=n=>n>=0?'up':'down';
+function spark(values){if(!values||values.length<2)return '';let w=104,h=34,min=Math.min(...values),max=Math.max(...values),range=max-min||1;let pts=values.map((v,i)=>`${i/(values.length-1)*w},${h-3-(v-min)/range*(h-6)}`).join(' ');let color=values.at(-1)>=values[0]?'#16a879':'#ea3943';return `<svg class="spark" viewBox="0 0 ${w} ${h}"><polyline points="${pts}" fill="none" stroke="${color}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>`}
+function render(){
+ let q=$('#search').value.trim().toLowerCase();
+ if(activeTab==='new'){
+  const approved=approvedCoins().filter(c=>!q||(c.name+' '+c.symbol+' '+(c.tags||[]).join(' ')+' '+(c.network||'')).toLowerCase().includes(q)).slice().reverse();
+  $('#count').textContent=`${approved.length} approved listings`;
+  $('#coins').innerHTML=approved.length?approved.map((c,i)=>`<tr class="rowclick" data-community-id="${esc(c.id)}"><td class="rank">${i+1}</td><td><div class="coin">${c.logo?`<img src="${esc(safeUrl(c.logo))}" alt="" loading="lazy">`:`<div class="avatar">${esc((c.symbol||'?').slice(0,3))}</div>`}<div><span class="coinname">${esc(c.name)}</span><span class="symbol">${esc((c.symbol||'').toUpperCase())}</span></div></div></td><td>${c.price?price(Number(c.price)):'—'}</td><td>${c.change24h!=null?pct(Number(c.change24h)):'—'}</td><td>—</td><td>${c.marketCap?money(Number(c.marketCap)):'—'}</td><td>${c.volume?money(Number(c.volume)):'—'}</td><td><span class="pill">Approved</span></td></tr>`).join(''):'<tr><td colspan="8" class="empty">No approved community listings yet. Coins appear here only after admin approval.</td></tr>';
+  renderCommunityCoins(q);return;
+ }
+ let list=[...coins];
+ if(activeTab==='watchlist')list=list.filter(c=>isSaved(c.id));
+ if(q)list=list.filter(c=>(c.name+' '+c.symbol).toLowerCase().includes(q));
+ if(activeTab==='trending'||activeTab==='gainers')list.sort((a,b)=>(b.price_change_percentage_24h||0)-(a.price_change_percentage_24h||0));
+ else list.sort((a,b)=>sortAsc?(a.market_cap||0)-(b.market_cap||0):(b.market_cap||0)-(a.market_cap||0));
+ $('#count').textContent=`Phase ${phase} · Showing ${list.length} coins`;
+ $('#coins').innerHTML=list.length?list.map((c,i)=>`<tr class="rowclick" data-id="${esc(c.id)}"><td class="rank">${c.market_cap_rank||i+1}</td><td><div class="coin"><img src="${esc(safeUrl(c.image))}" alt="" loading="lazy"><div><span class="coinname">${esc(c.name)}</span><span class="symbol">${esc((c.symbol||'').toUpperCase())}</span></div></div></td><td data-label="Price">${price(c.current_price)}</td><td data-label="24h %" class="${cls(c.price_change_percentage_24h)}">${pct(c.price_change_percentage_24h)}</td><td data-label="7d trend">${spark(c.sparkline_in_7d?.price)}</td><td>${money(c.market_cap)}</td><td>${money(c.total_volume)}</td><td><button class="star ${isSaved(c.id)?'on':''}" data-star="${esc(c.id)}" aria-label="${isSaved(c.id)?'Remove from':'Add to'} watchlist">${isSaved(c.id)?'★':'☆'}</button></td></tr>`).join(''):'<tr><td colspan="8" class="empty">No coins found. Try another coin or add coins to your watchlist.</td></tr>';
+ renderCommunityCoins(q);
+}
+
+
+function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function getStore(k){try{const v=JSON.parse(localStorage.getItem(k)||'[]');return Array.isArray(v)?v:[]}catch(e){return []}}
+function setStore(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){console.warn('MemeRush storage unavailable:',e);return false}}
+function safeUrl(value){try{const u=new URL(String(value||''),location.href);return ['http:','https:'].includes(u.protocol)?u.href:''}catch(e){return ''}}
+function approvedCoins(){return getStore('memerush_approved_coins')}
+
+function appendCommunityRows(q=''){
+ let list=approvedCoins().filter(c=>!q||(c.name+' '+c.symbol+' '+(c.tags||[]).join(' ')+' '+(c.network||'')+' '+(c.contract||'')).toLowerCase().includes(q));
+ if(!list.length)return;
+ let rows=list.slice().reverse().map((c,i)=>`<tr class="rowclick" data-community-id="${esc(c.id)}"><td class="rank">C${i+1}</td><td><div class="coin">${c.logo?`<img src="${esc(c.logo)}" alt="${esc(c.name)}" onerror="this.style.display='none'">`:`<div class="avatar">${esc((c.symbol||'?').slice(0,3))}</div>`}<div><span class="coinname">${esc(c.name)}</span><span class="symbol">${esc(c.symbol)}</span><br><small class="muted">${esc(c.network)} · ${(c.tags||[]).map(esc).join(', ')}</small></div></div></td><td>—</td><td class="muted">Awaiting market data</td><td>—</td><td>—</td><td>—</td><td>${safeUrl(c.website)?`<a class="pill" href="${esc(safeUrl(c.website))}" target="_blank" rel="noopener noreferrer">Website</a>`:'<span class="pill">New</span>'}</td></tr>`).join('');
+ $('#coins').insertAdjacentHTML('afterbegin',rows);
+}
+function renderSubmitListed(){
+ const ap=approvedCoins().slice().reverse(),pend=getStore('memerush_coin_submissions').filter(c=>c.status==='pending');
+ const av=c=>c.logo?`<img src="${esc(safeUrl(c.logo))}" alt="" style="width:42px;height:42px;border-radius:50%;object-fit:cover" onerror="this.style.display='none'">`:`<div class="avatar">${esc((c.symbol||'?').slice(0,3))}</div>`;
+ $('#listedCount').textContent=ap.length;
+ $('#submitListedCoins').innerHTML=ap.map(c=>`<div class="community-coin" data-community-card="${esc(c.id)}" role="button" tabindex="0" style="cursor:pointer">${av(c)}<div class="coin-info"><b>${esc(c.name)} <span class="symbol">${esc(c.symbol)}</span></b><small>${esc(c.network)} · ${esc((c.tags||[]).slice(0,3).join(', '))}</small></div><span class="pill">Listed</span></div>`).join('')||'<div class="muted">No approved listings yet. Approved coins will appear here.</div>';
+ $('#submitPending').innerHTML=pend.length?'<div class="api-help"><b>Your submissions awaiting review (this browser)</b></div>'+pend.map(c=>`<div class="community-coin" style="margin-top:8px">${av(c)}<div class="coin-info"><b>${esc(c.name)} <span class="symbol">${esc(c.symbol)}</span></b><small>${esc(c.network)} · Payment pending verification</small></div><span class="pill">Pending</span></div>`).join(''):'';
+ $('#submitSuggest').innerHTML=ap.slice(0,6).map(c=>`<button class="search-result" data-search-community="${esc(c.id)}"><span><b>${esc(c.name)} (${esc(c.symbol)})</b><small>${esc(c.network)} · Approved listing</small></span></button>`).join('')||'<div class="muted">No approved community coins yet.</div>';
+}
+function renderCommunityCoins(q=''){
+ let list=approvedCoins().filter(c=>!q||(c.name+' '+c.symbol+' '+(c.tags||[]).join(' ')).toLowerCase().includes(q));
+ const logo=c=>c.logo?`<img src="${esc(c.logo)}" alt="${esc(c.name)}" style="width:42px;height:42px;border-radius:50%;object-fit:cover" onerror="this.style.display='none'">`:`<div class="avatar">${esc((c.symbol||'?').slice(0,3))}</div>`;
+ const tags=c=>(c.tags||[]).slice(0,3).map(t=>`<span class="pill">${esc(t)}</span>`).join(' ');
+ $('#newCoinStrip').innerHTML=list.length?list.slice().reverse().map(c=>`<div class="community-coin" data-community-card="${esc(c.id)}" role="button" tabindex="0" style="cursor:pointer">${logo(c)}<div class="coin-info"><b>${esc(c.name)} <span class="symbol">${esc(c.symbol)}</span></b><small>${esc(c.network)} · ${tags(c)}</small>${safeUrl(c.website)?`<small><a href="${esc(safeUrl(c.website))}" target="_blank" rel="noopener noreferrer">Official website ↗</a></small>`:''}</div><span class="pill">New</span></div>`).join(''):'<div class="muted">No approved meme coin listings yet. Approved listings will appear here.</div>';
+ $('#communityCoinList').innerHTML=list.slice().reverse().slice(0,8).map(c=>`<div class="community-coin" data-community-card="${esc(c.id)}" role="button" tabindex="0" style="cursor:pointer">${logo(c)}<div class="coin-info"><b>${esc(c.name)}</b><small>${esc(c.symbol)} · ${esc(c.network)}</small></div></div>`).join('')||'<div class="muted">No new listings yet.</div>';renderSubmitListed();
+}
+
+function saved(){return getStore('memerush_watchlist')}
+function isSaved(id){return saved().includes(id)}
+function toggleSave(id){let a=saved();a=a.includes(id)?a.filter(x=>x!==id):[...a,id];if(!setStore('memerush_watchlist',a))alert('Could not save your watchlist. Browser storage may be full or disabled.');render()}
+async function load(){
+ const key=localStorage.getItem(API_KEY_STORE)||'',headers=key?{'x-cg-demo-api-key':key}:{};
+ const cached=()=>{try{return JSON.parse(localStorage.getItem(CACHE_KEY+phase)||'null')}catch(e){return null}};
+ const status=(kind,title,msg)=>{$('#apiDot').className='dot '+kind;$('#apiStatus').textContent=title;$('#apiMessage').textContent=msg};
+ status('','Connecting…','Checking CoinGecko market data.');
+ try{
+  const r=await fetch(API+'/coins/markets?vs_currency=usd&category=meme-token&order=market_cap_desc&per_page=100&page='+phase+'&sparkline=true&price_change_percentage=24h,7d',{headers,cache:'no-store'});
+  if(!r.ok)throw Error(r.status===429?'Rate limit reached (429). Please wait and refresh later.':'CoinGecko API error: HTTP '+r.status);
+  const data=await r.json();if(!Array.isArray(data)||!data.length)throw Error('Market provider returned empty data.');
+  coins=data;localStorage.setItem(CACHE_KEY+phase,JSON.stringify({coins:data,savedAt:Date.now()}));render();
+  $('#updated').textContent='Updated '+new Date().toLocaleTimeString();
+  status('ok','Connected','CoinGecko data received. REST prices refresh periodically; this is not tick-by-tick streaming.');
+  const now=Date.now();
+  if(now-lastGlobalFetch>15*60*1000){lastGlobalFetch=now;fetch(API+'/global',{headers,cache:'no-store'}).then(x=>{if(!x.ok)throw Error();return x.json()}).then(x=>{let d=x.data;$('#globalcap').textContent=money(d.total_market_cap.usd);$('#volume').textContent=money(d.total_volume.usd);$('#dominance').textContent=(d.market_cap_percentage.btc||0).toFixed(1)+'%';let ch=d.market_cap_change_percentage_24h_usd;$('#globalchange').textContent=pct(ch)+' in 24h';$('#globalchange').className='change '+cls(ch);$('#ticker').innerHTML=`<span>Market Cap <b>${money(d.total_market_cap.usd)}</b></span><span>24h Volume <b>${money(d.total_volume.usd)}</b></span><span>BTC Dominance <b>${(d.market_cap_percentage.btc||0).toFixed(1)}%</b></span><span>Active Cryptocurrencies <b>${d.active_cryptocurrencies?.toLocaleString()||'—'}</b></span>`}).catch(()=>{})}
+  if(now-lastFearFetch>30*60*1000){lastFearFetch=now;fetch('https://api.alternative.me/fng/?limit=1',{cache:'no-store'}).then(x=>{if(!x.ok)throw Error();return x.json()}).then(x=>{let f=x.data[0];$('#fear').textContent=f.value+'/100';$('#fearlabel').textContent=f.value_classification}).catch(()=>{})}
+ }catch(e){let old=cached();if(old?.coins?.length){coins=old.coins;render();$('#updated').textContent='Cached '+new Date(old.savedAt).toLocaleTimeString();status('bad','Using saved data',e.message+' Saved prices are not live.')}else{status('bad','Not connected',e.message);$('#coins').innerHTML=`<tr><td colspan="8" class="empty">Could not load live data. Check your internet connection, then Refresh. The provider may temporarily rate-limit requests.<br><small>${e.message}</small></td></tr>`;$('#updated').textContent='Data unavailable'}}
+}
+function drawChart(points){let c=$('#detailchart'),ctx=c.getContext('2d'),w=c.clientWidth,h=c.clientHeight,dpr=window.devicePixelRatio||1;c.width=w*dpr;c.height=h*dpr;ctx.scale(dpr,dpr);ctx.clearRect(0,0,w,h);if(!points?.length)return;let vals=points.map(x=>x[1]),min=Math.min(...vals),max=Math.max(...vals),range=max-min||1;ctx.strokeStyle=getComputedStyle(document.documentElement).getPropertyValue('--line').trim()||'#292820';ctx.lineWidth=1;for(let i=1;i<4;i++){let y=i*h/4;ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(w,y);ctx.stroke()}ctx.beginPath();points.forEach((p,i)=>{let x=i/(points.length-1)*w,y=h-12-(p[1]-min)/range*(h-24);i?ctx.lineTo(x,y):ctx.moveTo(x,y)});ctx.strokeStyle=vals.at(-1)>=vals[0]?'#16a879':'#ea3943';ctx.lineWidth=2.5;ctx.stroke();ctx.lineTo(w,h);ctx.lineTo(0,h);ctx.closePath();let grad=ctx.createLinearGradient(0,0,0,h);grad.addColorStop(0,vals.at(-1)>=vals[0]?'#16a87933':'#ea394333');grad.addColorStop(1,'transparent');ctx.fillStyle=grad;ctx.fill()}
+async function openCoin(id){activeGeckoCoin=null;let c=coins.find(x=>x.id===id);if(!c)return;activeCoin=c;$('#modal').classList.add('show');$('#detailname').innerHTML=`<div class="coin"><img src="${esc(safeUrl(c.image))}"><div><b>${esc(c.name)}</b> <span class="symbol">${esc((c.symbol||'').toUpperCase())}</span></div></div>`;$('#detailprice').textContent=price(c.current_price);$('#detailchange').textContent=pct(c.price_change_percentage_24h)+' (24h)';$('#detailchange').className='change '+cls(c.price_change_percentage_24h);$('#detailstats').innerHTML=`<div><small>Market Cap</small><b>${money(c.market_cap)}</b></div><div><small>24h Volume</small><b>${money(c.total_volume)}</b></div><div><small>24h High</small><b>${price(c.high_24h)}</b></div><div><small>24h Low</small><b>${price(c.low_24h)}</b></div><div><small>Circulating Supply</small><b>${c.circulating_supply?.toLocaleString()||'—'}</b></div><div><small>Market Rank</small><b>#${c.market_cap_rank||'—'}</b></div><div><small>7d Change</small><b class="${cls(c.price_change_percentage_7d_in_currency)}">${pct(c.price_change_percentage_7d_in_currency)}</b></div><div><small>All-Time High</small><b>${price(c.ath)} (${pct(c.ath_change_percentage)})</b></div><div><small>Fully Diluted Valuation</small><b>${money(c.fully_diluted_valuation)}</b></div><div><small>Total Supply</small><b>${c.total_supply?.toLocaleString()||'—'}</b></div><div><small>Max Supply</small><b>${c.max_supply?.toLocaleString()||'∞ / n.a.'}</b></div>`;await loadChart(1);loadCoinLinks(c.id)}
+async function loadCoinLinks(id){const box=$('#detailLinks');box.innerHTML='<div class="muted">Loading official links and project details…</div>';try{const key=localStorage.getItem(API_KEY_STORE)||'',headers=key?{'x-cg-demo-api-key':key}:{};const r=await fetch(`${API}/coins/${encodeURIComponent(id)}?localization=false&tickers=false&market_data=false&community_data=true&developer_data=false&sparkline=false`,{headers});if(!r.ok)throw Error();const d=await r.json(),l=d.links||{},items=[['Website',l.homepage?.find(Boolean)],['X / Twitter',l.twitter_screen_name?`https://x.com/${l.twitter_screen_name}`:null],['Telegram',l.telegram_channel_identifier?`https://t.me/${l.telegram_channel_identifier}`:null],['Discord',l.chat_url?.find(x=>/discord/i.test(x))],['Reddit',l.subreddit_url],['Explorer',l.blockchain_site?.find(Boolean)],['GitHub',l.repos_url?.github?.find(Boolean)]];box.innerHTML=items.map(([n,u])=>`<div><small>${n}</small><b>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">Open ↗</a>`:'—'}</b></div>`).join('')+`<div><small>X followers</small><b>${d.community_data?.twitter_followers?.toLocaleString()||'—'}</b></div><div><small>Telegram members</small><b>${d.community_data?.telegram_channel_user_count?.toLocaleString()||'—'}</b></div><div style="grid-column:1/-1"><small>Description</small><b>${esc((d.description?.en||'').replace(/<[^>]*>/g,'').slice(0,1200)||'No description supplied by market provider.')}</b></div>`}catch(e){box.innerHTML='<div class="muted">Official links and description are unavailable from the market provider for this coin.</div>'}}
+async function openGlobalCoin(id){try{const key=localStorage.getItem(API_KEY_STORE)||'',headers=key?{'x-cg-demo-api-key':key}:{};const r=await fetch(`${API}/coins/${encodeURIComponent(id)}?localization=false&tickers=false&market_data=true&community_data=true&developer_data=false&sparkline=false`,{headers});if(!r.ok)throw Error();const d=await r.json(),m=d.market_data||{};activeGeckoCoin=null;activeCoin={id:d.id};$('#modal').classList.add('show');$('.periods').style.display='flex';$('#detailchart').style.display='block';$('#detailname').innerHTML=`<div class="coin"><img src="${esc(d.image?.small||'')}"><div><b>${esc(d.name)}</b> <span class="symbol">${esc((d.symbol||'').toUpperCase())}</span></div></div>`;$('#detailprice').textContent=money(m.current_price?.usd);$('#detailchange').textContent=(m.price_change_percentage_24h??'—')+'% (24h)';$('#detailstats').innerHTML=`<div><small>Market Cap</small><b>${money(m.market_cap?.usd)}</b></div><div><small>24h Volume</small><b>${money(m.total_volume?.usd)}</b></div><div><small>24h High</small><b>${money(m.high_24h?.usd)}</b></div><div><small>24h Low</small><b>${money(m.low_24h?.usd)}</b></div><div><small>Circulating Supply</small><b>${m.circulating_supply?.toLocaleString()||'—'}</b></div><div><small>Market Rank</small><b>#${d.market_cap_rank||'—'}</b></div>`;const l=d.links||{},items=[['Website',l.homepage?.find(Boolean)],['X / Twitter',l.twitter_screen_name?`https://x.com/${l.twitter_screen_name}`:null],['Telegram',l.telegram_channel_identifier?`https://t.me/${l.telegram_channel_identifier}`:null],['Discord',l.chat_url?.find(x=>/discord/i.test(x))],['Reddit',l.subreddit_url],['Explorer',l.blockchain_site?.find(Boolean)]];$('#detailLinks').innerHTML=items.map(([n,u])=>`<div><small>${n}</small><b>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">Open ↗</a>`:'—'}</b></div>`).join('')+`<div style="grid-column:1/-1"><small>Description</small><b>${esc((d.description?.en||'').replace(/<[^>]*>/g,'').slice(0,1200)||'No description supplied.')}</b></div>`;await loadChart(1)}catch(e){alert('Coin details are temporarily unavailable. Please try again.')}}
+async function loadChart(d){if(!activeCoin)return;days=d;document.querySelectorAll('.periods button').forEach(b=>b.classList.toggle('active',+b.dataset.days===d));let ctx=$('#detailchart').getContext('2d');ctx.clearRect(0,0,$('#detailchart').width,$('#detailchart').height);try{const key=localStorage.getItem(API_KEY_STORE)||'',headers=key?{'x-cg-demo-api-key':key}:{};let r=await fetch(`${API}/coins/${encodeURIComponent(activeCoin.id)}/market_chart?vs_currency=usd&days=${d}`,{headers});if(!r.ok)throw Error();let data=await r.json();drawChart(data.prices)}catch(e){$('#detailchart').getContext('2d').font='14px sans-serif';$('#detailchart').getContext('2d').fillStyle='#8993a5';$('#detailchart').getContext('2d').fillText('Chart temporarily unavailable',15,35)}}
+document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.closest('[data-community-card]')){e.preventDefault();const card=e.target.closest('[data-community-card]');const cc=approvedCoins().find(x=>x.id===card.dataset.communityCard);if(cc)openCommunityCoin(cc)}});
+document.addEventListener('click',e=>{let communityCard=e.target.closest('[data-community-card]');if(communityCard&&!e.target.closest('a')){let cc=approvedCoins().find(x=>x.id===communityCard.dataset.communityCard);if(cc)openCommunityCoin(cc);return}let star=e.target.closest('[data-star]');if(star){e.stopPropagation();toggleSave(star.dataset.star);return}if(e.target.closest('a'))return;let row=e.target.closest('tr[data-id]');if(row){openCoin(row.dataset.id);return}let communityRow=e.target.closest('tr[data-community-id]');if(communityRow){let cc=approvedCoins().find(x=>x.id===communityRow.dataset.communityId);if(cc)openCommunityCoin(cc);return}let go=e.target.closest('[data-go]');if(go){if(go.dataset.go==='submit')showPage('submit');else{goHome();setExplore(go.dataset.go)}return}let ph=e.target.closest('[data-phase]');if(ph){phase=+ph.dataset.phase;document.querySelectorAll('[data-phase]').forEach(b=>b.classList.toggle('active',b===ph));coins=[];$('#coins').innerHTML='<tr><td colspan="8" class="loading">Loading Phase '+phase+'…</td></tr>';load();return}let tab=e.target.closest('[data-explore]');if(tab){setExplore(tab.dataset.explore);return}let nav=e.target.closest('[data-nav]');if(nav){let n=nav.dataset.nav;if(['submit','community','account','menu','about'].includes(n)){showPage(n);return}goHome()}let period=e.target.closest('[data-days]');if(period){if(activeGeckoCoin)loadGeckoChart(+period.dataset.days);else loadChart(+period.dataset.days)}});
+$('#search').addEventListener('input',render);
+
+function openCommunityCoin(c){
+ $('#modal').classList.add('show');
+ $('#detailname').innerHTML=`<div class="coin">${c.logo?`<img src="${esc(safeUrl(c.logo))}" alt="">`:''}<div><b>${esc(c.name)}</b> <span class="symbol">${esc(c.symbol)}</span></div></div>${safeUrl(c.banner)?`<img class="coin-banner" src="${esc(safeUrl(c.banner))}" alt="${esc(c.name)} banner">`:''}`;
+ $('#detailprice').textContent=c.price?price(Number(c.price)):'Community listing';$('#detailchange').textContent=c.change24h!=null?pct(Number(c.change24h))+' (24h)':'Market data not connected';$('#detailchange').className='change';
+ $('.periods').style.display='none';$('#detailchart').style.display='none';
+ $('#detailLinks').innerHTML=safeUrl(c.chartUrl)?`<div><small>Price Chart</small><b><a href="${esc(safeUrl(c.chartUrl))}" target="_blank" rel="noopener noreferrer">Open chart ↗</a></b></div>`:'<div><small>Price Chart</small><b>Chart link not provided</b></div>';$('#detailstats').innerHTML=`<div><small>Network</small><b>${esc(c.network||'—')}</b></div><div><small>Contract / Mint</small><b style="overflow-wrap:anywhere">${esc(c.contract||'—')}</b></div><div><small>Total Supply / Amount</small><b>${esc(c.totalSupply||'—')}</b></div><div><small>Market Cap</small><b>${c.marketCap?money(Number(c.marketCap)):'—'}</b></div><div><small>24h Volume</small><b>${c.volume?money(Number(c.volume)):'—'}</b></div><div><small>Tags</small><b>${esc((c.tags||[]).join(', ')||'—')}</b></div><div><small>Website</small><b>${safeUrl(c.website)?`<a href="${esc(safeUrl(c.website))}" target="_blank" rel="noopener noreferrer">Visit website ↗</a>`:'—'}</b></div><div><small>X / Twitter</small><b>${safeUrl(c.twitter)?`<a href="${esc(safeUrl(c.twitter))}" target="_blank" rel="noopener noreferrer">Open ↗</a>`:'—'}</b></div><div><small>Telegram</small><b>${safeUrl(c.telegram)?`<a href="${esc(safeUrl(c.telegram))}" target="_blank" rel="noopener noreferrer">Open ↗</a>`:'—'}</b></div><div><small>Discord</small><b>${safeUrl(c.discord)?`<a href="${esc(safeUrl(c.discord))}" target="_blank" rel="noopener noreferrer">Open ↗</a>`:'—'}</b></div><div style="grid-column:1/-1"><small>Description</small><b>${esc(c.description||'No description provided.')}</b></div>`;
+}
+function openFullSearch(){document.body.classList.remove('special-view');document.querySelectorAll('.page-panel').forEach(x=>x.classList.remove('active'));$('#searchOverlay').classList.add('show');$('#fullSearch').value=$('#search').value||'';renderSearchResults($('#fullSearch').value);setTimeout(()=>$('#fullSearch').focus(),40)}
+let searchRequest=0,searchDebounce=null;
+async function searchContractAddress(address,req){
+ const r=await fetch(`https://api.geckoterminal.com/api/v2/search/pools?query=${encodeURIComponent(address)}`,{headers:{'accept':'application/json'}});
+ if(!r.ok)throw Error('Contract address search unavailable');
+ const data=await r.json();if(req!==searchRequest)return [];
+ return (data.data||[]).slice(0,12).map(pool=>{
+  const a=pool.attributes||{},rel=pool.relationships||{};
+  const baseId=rel.base_token?.data?.id||'';
+  const token=(data.included||[]).find(x=>x.id===baseId)||{};
+  const ta=token.attributes||{};
+  return {poolId:pool.id,network:pool.id.split('_')[0]||'',poolAddress:a.address||'',name:ta.name||a.name||'Unknown token',symbol:ta.symbol||'',tokenAddress:ta.address||'',price:a.base_token_price_usd,marketCap:a.market_cap_usd||a.fdv_usd,volume:a.volume_usd?.h24,change:a.price_change_percentage?.h24,liquidity:a.reserve_in_usd};
+ });
+}
+function openGeckoPoolCoin(c){
+ activeCoin=null;activeGeckoCoin=c;$('#modal').classList.add('show');$('.periods').style.display='flex';$('#detailchart').style.display='block';$('#detailchart').style.height='190px';
+ $('#detailname').innerHTML=`<div class="coin"><div><b>${esc(c.name)}</b> <span class="symbol">${esc((c.symbol||'').toUpperCase())}</span></div></div>`;
+ $('#detailprice').textContent=c.price?money(Number(c.price)):'Price unavailable';$('#detailchange').textContent=c.change?`${Number(c.change).toFixed(2)}% (24h)`:'Market change unavailable';
+ $('#detailstats').innerHTML=`<div><small>Contract Address</small><b>${esc(c.tokenAddress||'Not returned')}</b></div><div><small>Network</small><b>${esc(c.network)}</b></div><div><small>Market Cap / FDV</small><b>${c.marketCap?money(Number(c.marketCap)):'—'}</b></div><div><small>24h Volume</small><b>${c.volume?money(Number(c.volume)):'—'}</b></div><div><small>Liquidity</small><b>${c.liquidity?money(Number(c.liquidity)):'—'}</b></div><div><small>Pool Address</small><b>${esc(c.poolAddress||'—')}</b></div>`;
+ $('#detailLinks').innerHTML='<div><small>Data source</small><b>GeckoTerminal</b></div><div><small>Chart</small><b>GeckoTerminal market history</b></div>';
+ loadGeckoChart(1);
+}
+async function loadGeckoChart(days){if(!activeGeckoCoin)return;document.querySelectorAll('.periods button').forEach(b=>b.classList.toggle('active',+b.dataset.days===days));const net=activeGeckoCoin.network,pool=activeGeckoCoin.poolAddress;if(!net||!pool)return;const timeframe=days<=1?'hour':'day',limit=days<=1?24:Math.min(days,365);try{const r=await fetch(`https://api.geckoterminal.com/api/v2/networks/${encodeURIComponent(net)}/pools/${encodeURIComponent(pool)}/ohlcv/${timeframe}?aggregate=1&limit=${limit}&currency=usd`,{headers:{'accept':'application/json'}});if(!r.ok)throw Error();const d=await r.json(),rows=d.data?.attributes?.ohlcv_list||[];if(!rows.length)throw Error();drawChart(rows.slice().reverse().map(x=>[x[0],Number(x[4])]));}catch(e){const c=$('#detailchart'),ctx=c.getContext('2d');ctx.clearRect(0,0,c.width,c.height);ctx.font='13px sans-serif';ctx.fillStyle='#8993a5';ctx.fillText('Chart temporarily unavailable',12,28);}}
+
+
+async function renderSearchResults(query=''){
+ const req=++searchRequest,q=query.trim(),lower=q.toLowerCase();
+ const approved=approvedCoins().filter(c=>!q||(c.name+' '+c.symbol+' '+(c.tags||[]).join(' ')+' '+(c.network||'')+' '+(c.contract||'')).toLowerCase().includes(lower));
+ const local=coins.filter(c=>!q||(c.name+' '+c.symbol+' '+(c.contract_address||'')).toLowerCase().includes(lower)).slice(0,12);
+ const localIds=new Set(local.map(c=>String(c.id))),approvedIds=new Set(approved.map(c=>String(c.id)));
+ let html=local.map(c=>`<button class="search-result" data-search-live="${esc(c.id)}"><img src="${esc(c.image)}" alt=""><span><b>${esc(c.name)} (${esc(c.symbol.toUpperCase())})</b><small>Market data · ${price(c.current_price)}</small></span></button>`).join('');
+ html+=approved.map(c=>`<button class="search-result" data-search-community="${esc(c.id)}">${c.logo?`<img src="${esc(c.logo)}" alt="">`:`<span class="avatar">${esc((c.symbol||'?').slice(0,3))}</span>`}<span><b>${esc(c.name)} (${esc(c.symbol)})</b><small>New MemeRush listing · ${esc(c.network)}</small></span></button>`).join('');
+ if(!q){$('#searchResults').innerHTML=html||'<div class="empty">Type a coin name, ticker or contract address to search.</div>';$('#searchHint').textContent='Search coins by name, ticker, contract address or MemeRush listing.';return;}
+ $('#searchResults').innerHTML=html+'<div class="loading">Searching global coins and contract addresses…</div>';
+ const isAddress=q.length>=25 && !/\s/.test(q);
+ let globalHtml='',addressHtml='';
+ try{
+  const key=localStorage.getItem(API_KEY_STORE)||'',headers=key?{'x-cg-demo-api-key':key}:{};
+  const r=await fetch(`${API}/search?query=${encodeURIComponent(q)}`,{headers});
+  if(r.ok){const data=await r.json();if(req!==searchRequest)return;const seen=new Set([...localIds,...approvedIds]);globalHtml=(data.coins||[]).slice(0,50).map(c=>{if(seen.has(String(c.id)))return '';seen.add(String(c.id));return `<button class="search-result" data-global-coin="${esc(c.id)}"><img src="${esc(c.large||c.thumb||'')}" alt="" onerror="this.style.display='none'"><span><b>${esc(c.name)} (${esc((c.symbol||'').toUpperCase())})</b><small>Global CoinGecko catalogue · Rank ${c.market_cap_rank||'—'}</small></span></button>`}).join('');}
+ }catch(e){}
+ if(isAddress){
+  try{const found=await searchContractAddress(q,req);if(req!==searchRequest)return;addressHtml=found.map((c,i)=>`<button class="search-result" data-gecko-result="${i}"><span class="avatar">${esc((c.symbol||'?').slice(0,3))}</span><span><b>${esc(c.name)} (${esc((c.symbol||'').toUpperCase())})</b><small>Contract match · ${esc(c.network)} · ${esc(c.tokenAddress||c.poolAddress)}</small></span></button>`).join('');window.__mrAddressResults=found;}catch(e){addressHtml='<div class="empty">Contract search provider is temporarily unavailable. Try again later.</div>';}
+ }
+ if(req!==searchRequest)return;
+ $('#searchResults').innerHTML=html+addressHtml+globalHtml||'<div class="empty">No matching cryptocurrency or community listing found.</div>';
+ $('#searchHint').textContent=`Search results · ${isAddress?'Contract address lookup included':'CoinGecko global catalogue + MemeRush listings'}.`;
+}
+$('#searchOpen').onclick=openFullSearch;$('#closeSearch').onclick=()=>$('#searchOverlay').classList.remove('show');$('#fullSearch').addEventListener('input',e=>{const value=e.target.value;searchRequest++;clearTimeout(searchDebounce);searchDebounce=setTimeout(()=>renderSearchResults(value),320);$('#search').value=value;render()});
+document.addEventListener('click',e=>{let b=e.target.closest('[data-search-live]');if(b){$('#searchOverlay').classList.remove('show');openCoin(b.dataset.searchLive);return}b=e.target.closest('[data-search-community]');if(b){let c=approvedCoins().find(x=>x.id===b.dataset.searchCommunity);if(c){$('#searchOverlay').classList.remove('show');openCommunityCoin(c)}return}b=e.target.closest('[data-global-coin]');if(b){$('#searchOverlay').classList.remove('show');openGlobalCoin(b.dataset.globalCoin);return}b=e.target.closest('[data-gecko-result]');if(b){const c=(window.__mrAddressResults||[])[Number(b.dataset.geckoResult)];if(c){$('#searchOverlay').classList.remove('show');openGeckoPoolCoin(c)}return}});
+$('#search').addEventListener('focus',openFullSearch);
+($('#rankbtn')||{}).onclick=()=>{activeTab='all';document.querySelectorAll('[data-tab]').forEach(b=>b.classList.toggle('active',b.dataset.tab==='all'));$('#listtitle').textContent='Top Meme Coins';sortAsc=false;$('#sortcap').textContent='Market Cap ↓';render()};$('#refresh').onclick=load;$('#sortcap').onclick=()=>{sortAsc=!sortAsc;$('#sortcap').textContent='Market Cap '+(sortAsc?'↑':'↓');render()};$('#close').onclick=()=>{$('#modal').classList.remove('show');$('.periods').style.display='flex';$('#detailchart').style.display='block'};$('#modal').addEventListener('click',e=>{if(e.target.id==='modal'){$('#modal').classList.remove('show');$('.periods').style.display='flex';$('#detailchart').style.display='block'}});const savedTheme=(()=>{try{return localStorage.getItem('memerush_theme')||'dark'}catch(e){return 'dark'}})();document.documentElement.dataset.theme=savedTheme;$('#theme').textContent=savedTheme==='dark'?'☀':'☾';$('#theme').onclick=()=>{const next=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=next;$('#theme').textContent=next==='dark'?'☀':'☾';try{localStorage.setItem('memerush_theme',next)}catch(e){}};window.addEventListener('resize',()=>{if(activeGeckoCoin)loadGeckoChart(days);else if(activeCoin)loadChart(days)});
+
+
+
+let feedMode='latest';
+function renderFeed(){let posts=getStore('memerush_community_posts');if(feedMode==='top')posts.sort((a,b)=>(b.votes||0)-(a.votes||0));else posts.sort((a,b)=>b.createdAt-a.createdAt);if(feedMode==='mine')posts=posts.filter(p=>wallet&&p.wallet===wallet);$('#communityFeed').innerHTML=posts.length?posts.map(p=>`<article class="post"><div class="post-meta"><b>${esc(p.author||'Community member')}</b><span>${new Date(p.createdAt).toLocaleString()}</span></div>${p.text?`<p>${esc(p.text)}</p>`:''}${/^data:image\/(png|jpe?g|webp|gif);base64,/.test(p.image||'')?`<img class="post-image" src="${esc(p.image)}" alt="Community post image" loading="lazy">`:''}<div class="post-actions"><button data-vote-post="${p.id}">▲ ${p.votes||0} Vote</button><button data-report-post="${p.id}">Report</button></div></article>`).join(''):'<div class="empty">No community posts yet. Be the first to share an update.</div>'}
+let selectedPostImage='';
+$('#postImage').addEventListener('change',e=>{const f=e.target.files?.[0];if(!f){selectedPostImage='';$('#postPreview').style.display='none';$('#postImageName').textContent='Optional · JPG, PNG, WEBP';return}if(!f.type.startsWith('image/')){alert('Please choose an image file.');e.target.value='';return}if(f.size>2*1024*1024){alert('Please choose an image smaller than 2 MB.');e.target.value='';return}const reader=new FileReader();reader.onload=()=>{selectedPostImage=String(reader.result||'');$('#postPreview').src=selectedPostImage;$('#postPreview').style.display='block';$('#postImageName').textContent=f.name};reader.readAsDataURL(f)});
+$('#postForm').addEventListener('submit',e=>{e.preventDefault();if(!wallet){connectWallet();return}let text=$('#postText').value.trim();if(!text&&!selectedPostImage)return;if(Date.now()-lastPost<20000){alert('Please wait a few seconds before posting again.');return}lastPost=Date.now();let a=getStore('memerush_community_posts');a.push({id:'p'+Date.now(),author:short(wallet),wallet,text,image:selectedPostImage,votes:0,createdAt:Date.now()});setStore('memerush_community_posts',a);$('#postText').value='';$('#postImage').value='';selectedPostImage='';$('#postPreview').style.display='none';$('#postImageName').textContent='Optional · JPG, PNG, WEBP';renderFeed()});
+document.querySelectorAll('[data-feed]').forEach(b=>b.addEventListener('click',()=>{feedMode=b.dataset.feed;document.querySelectorAll('[data-feed]').forEach(x=>x.classList.toggle('active',x===b));renderFeed()}));
+let phase=1;
+const DEX_MODES=['hot','new','volume','gainers'];
+function setExplore(m){document.querySelectorAll('[data-explore]').forEach(b=>b.classList.toggle('active',b.dataset.explore===m));const dex=DEX_MODES.includes(m);$('#liveDiscovery').hidden=!dex;$('#marketView').hidden=dex;if(dex){$('#phaseTabs').hidden=false;$('#sortcap').hidden=false;discoveryMode=m;renderDiscovery();return}activeTab={top:'all',watchlist:'watchlist',listings:'new'}[m];$('#phaseTabs').hidden=m==='listings';$('#sortcap').hidden=m==='listings';$('#listtitle').textContent={top:'Top Meme Coins',watchlist:'Your Watchlist',listings:'Approved Meme Coin Listings'}[m];render()}
+function goHome(){document.body.classList.remove('special-view');document.querySelectorAll('.page-panel').forEach(x=>x.classList.remove('active'));document.querySelectorAll('[data-nav]').forEach(b=>b.classList.toggle('active',b.dataset.nav==='overview'));window.scrollTo({top:0,behavior:'smooth'})}
+function renderActivity(){$('#actWatch').textContent=saved().length;$('#actPosts').textContent=getStore('memerush_community_posts').filter(p=>wallet&&p.wallet===wallet).length;$('#actSubs').textContent=getStore('memerush_coin_submissions').length}
+$('#menuTheme').onclick=()=>$('#theme').click();
+ $('#drawerTheme').onclick=()=>$('#theme').click();
+ const closeDrawer=()=>$('#drawerBackdrop').classList.remove('open');
+ $('#drawerOpen').onclick=()=>$('#drawerBackdrop').classList.add('open');
+ $('#drawerClose').onclick=closeDrawer;
+ $('#drawerBackdrop').addEventListener('click',e=>{if(e.target===$('#drawerBackdrop'))closeDrawer()});
+ document.addEventListener('click',e=>{if(e.target.closest('.side-drawer [data-nav]')||e.target.closest('.side-drawer [data-go]'))closeDrawer();if(e.target.closest('.side-drawer [data-explore]')){closeDrawer();goHome();setExplore('hot')}});
+
+function showPage(name){if(name==='account')renderActivity();document.body.classList.add('special-view');document.querySelectorAll('.page-panel').forEach(x=>x.classList.remove('active'));const ids={submit:'submitPage',community:'communityPage',account:'accountPage',menu:'menuPage',about:'aboutPage'};if(ids[name])$('#'+ids[name]).classList.add('active');document.querySelectorAll('[data-nav]').forEach(b=>b.classList.toggle('active',b.dataset.nav===name));window.scrollTo({top:0,behavior:'smooth'})}
+function setAccountMessage(msg){$('#accountMessage').textContent=msg}
+const SITE_LINKS={x:'',telegram:'',discord:'',email:''}; // add your official links here
+function httpsUrl(v){try{const u=new URL(v);return u.protocol==='https:'?u.href:''}catch(e){return ''}}
+function renderSiteLinks(){const L=[['X / Twitter',SITE_LINKS.x],['Telegram',SITE_LINKS.telegram],['Discord',SITE_LINKS.discord],['Email',SITE_LINKS.email&&'mailto:'+SITE_LINKS.email]].filter(x=>x[1]&&(x[0]==='Email'||httpsUrl(x[1])));const h=L.length?L.map(([n,u])=>`<a class="pill" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${n}</a>`).join(''):'<span class="muted" style="font-size:13px">Official channels will be added soon.</span>';document.querySelectorAll('.site-links').forEach(x=>x.innerHTML=h)}
+let wallet='',lastPost=0;
+const short=a=>a?a.slice(0,4)+'…'+a.slice(-4):'';
+const walletProv=()=>window.phantom?.solana?.isPhantom?window.phantom.solana:(window.solflare?.isSolflare?window.solflare:(window.backpack?.solana||window.solana));
+function updateWalletUI(){const on=!!wallet;$('#walletBtn').classList.toggle('on',on);$('#walletBtn .wl-t').textContent=on?short(wallet):'Connect';$('#walletConnect').hidden=on;$('#walletDisconnect').hidden=!on;$('#accountProfile').textContent=on?'Connected: '+wallet:'';$('#postGate').hidden=on;$('#postForm').style.display=on?'':'none';setAccountMessage(on?'Wallet connected. You can post and vote in the community.':'Not connected.')}
+async function connectWallet(){const p=walletProv();if(!p){setAccountMessage('No Solana wallet found. Open this site in the Phantom or Solflare in-app browser, or install a wallet extension.');showPage('account');return}try{const r=await p.connect();wallet=String((r&&r.publicKey)||p.publicKey||'')}catch(e){setAccountMessage('Connection cancelled.');return}updateWalletUI();renderFeed()}
+async function disconnectWallet(){try{await walletProv()?.disconnect?.()}catch(e){}wallet='';updateWalletUI();renderFeed()}
+$('#walletBtn').onclick=()=>wallet?showPage('account'):connectWallet();$('#walletConnect').onclick=connectWallet;$('#walletDisconnect').onclick=disconnectWallet;
+document.addEventListener('click',e=>{if(e.target.closest('[data-wallet-connect]'))connectWallet()});
+try{walletProv()?.connect({onlyIfTrusted:true}).then(r=>{wallet=String(r.publicKey);updateWalletUI();renderFeed()}).catch(()=>{})}catch(e){}
+
+$('#openSubmit').onclick=()=>showPage('submit');
+document.addEventListener('click',e=>{const b=e.target.closest('[data-menu-go]');if(!b)return;const n=b.dataset.menuGo;if(n==='overview'||n==='watchlist'){goHome();setExplore(n==='watchlist'?'watchlist':'hot')}else showPage(n)});
+$('#copyListingWallet').onclick=async()=>{let w=$('#listingWallet').textContent.trim();try{if(!navigator.clipboard?.writeText)throw Error('Clipboard unavailable');await navigator.clipboard.writeText(w);$('#submitMessage').textContent='Wallet address copied.'}catch(e){$('#submitMessage').textContent='Copy unavailable. Wallet: '+w}};
+$('#coinForm').addEventListener('submit',e=>{e.preventDefault();let f=new FormData(e.currentTarget),a=getStore('memerush_coin_submissions');let asset=String(f.get('asset'));if(!['SOL','USDC-SOL','USDT-SOL'].includes(asset)){$('#submitMessage').textContent='Select an accepted Solana payment asset.';return}let txid=String(f.get('txid')||'').trim();if(txid.length<20){$('#submitMessage').textContent='Enter a valid Solana transaction signature.';return}let c={id:'mr'+Date.now(),name:String(f.get('name')).trim(),symbol:String(f.get('symbol')).trim().toUpperCase(),network:String(f.get('network')).trim(),contract:String(f.get('contract')).trim(),website:httpsUrl(String(f.get('website')).trim()),logo:httpsUrl(String(f.get('logo')).trim()),banner:httpsUrl(String(f.get('banner')).trim()),chartUrl:httpsUrl(String(f.get('chartUrl')).trim()),totalSupply:String(f.get('totalSupply')||'').trim(),price:String(f.get('price')||'').trim(),marketCap:String(f.get('marketCap')||'').trim(),volume:String(f.get('volume')||'').trim(),change24h:String(f.get('change24h')||'').trim(),twitter:httpsUrl(String(f.get('twitter')).trim()),telegram:httpsUrl(String(f.get('telegram')).trim()),discord:httpsUrl(String(f.get('discord')).trim()),tags:String(f.get('tags')).split(',').map(x=>x.trim()).filter(Boolean),description:String(f.get('description')).trim(),asset,listingFeeUSD:1,txid,receiver:'7uPfzLPViWxt18UsmMsFHSjgv8erCyo8GLNCHCb8fUr9',paymentStatus:'Pending verification',status:'pending',createdAt:Date.now()};if(a.some(x=>String(x.txid||'').toLowerCase()===c.txid.toLowerCase())){$('#submitMessage').textContent='This transaction ID has already been submitted.';return}a.unshift(c);if(!setStore('memerush_coin_submissions',a)){$('#submitMessage').textContent='Could not save submission. Browser storage is unavailable or full.';return}e.currentTarget.reset();$('#submitMessage').textContent='Submission saved as pending in this browser. Payment still requires manual verification.';renderCommunityCoins();});
+document.addEventListener('click',e=>{let v=e.target.closest('[data-vote-post]');if(v){let p=getStore('memerush_community_posts'),c=p.find(x=>x.id===v.dataset.votePost);if(c){let voted=getStore('memerush_voted_posts');if(voted.includes(c.id)){alert('You have already voted on this post.');return}c.votes=(c.votes||0)+1;if(setStore('memerush_community_posts',p)&&setStore('memerush_voted_posts',[...voted,c.id]))renderFeed()}return}let report=e.target.closest('[data-report-post]');if(report){let reports=getStore('memerush_reported_posts');if(reports.includes(report.dataset.reportPost)){alert('You have already reported this post.');return}if(setStore('memerush_reported_posts',[...reports,report.dataset.reportPost]))alert('Report saved on this browser. It is not sent to a moderation server.')}});
+
+
+// Quick category navigation inspired by CoinVote's compact mobile controls.
+document.querySelectorAll('[data-shortcut]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-shortcut]').forEach(x=>x.classList.toggle('active',x===b));let k=b.dataset.shortcut;if(k==='watchlist'||k==='trending'){document.querySelector(`[data-tab="${k}"]`)?.click();return}if(k==='new'){document.querySelector('[data-tab="new"]')?.click();return}if(k==='presales'){showPage('submit');return}if(k==='gainers'){activeTab='gainers';$('#listtitle').textContent='Top Gainers · 24h';render();return}document.querySelector('[data-tab="all"]')?.click()}));
+
+
+
+// Multi-source live discovery: DexScreener + GeckoTerminal public market feeds.
+// Pump.fun/Raydium labels are inferred from the actual DEX/pool source; Jupiter is offered as a swap route.
+let discoveryItems=[], discoveryMode='hot', discoveryBusy=false, discoveryLastScan=0;
+const DISC_API='https://api.dexscreener.com';
+const GT_API='https://api.geckoterminal.com/api/v2';
+const discNum=n=>{n=Number(n)||0;if(n>=1e9)return '$'+(n/1e9).toFixed(2)+'B';if(n>=1e6)return '$'+(n/1e6).toFixed(2)+'M';if(n>=1e3)return '$'+(n/1e3).toFixed(1)+'K';return '$'+n.toFixed(n<1?6:2)};
+const discPct=n=>(Number(n)>=0?'+':'')+(Number(n)||0).toFixed(1)+'%';
+function discClass(n){return Number(n)>=0?'disc-positive':'disc-negative'}
+function discAge(t){let ms=Date.now()-Number(t||0);if(!t||!Number.isFinite(ms))return 'Age n/a';if(ms<3600000)return Math.max(1,Math.floor(ms/60000))+'m';if(ms<86400000)return Math.floor(ms/3600000)+'h';return Math.floor(ms/86400000)+'d'}
+function discScore(c){
+ const vol=Math.log10(Math.max(1,c.volume||0))*5;
+ const liq=Math.log10(Math.max(1,c.liquidity||0))*3;
+ const momentum=Math.max(-20,Math.min(35,(c.change||0)))*.8;
+ const tx=Math.log10(Math.max(1,c.txns||0))*4;
+ const age=c.createdAt?Math.max(0,12-(Date.now()-c.createdAt)/3600000):0;
+ return Math.max(0,Math.min(99,Math.round(vol+liq+momentum+tx+age)));
+}
+function discNormalize(pair,source='DexScreener'){
+ const b=pair.baseToken||{},a=pair.attributes||{},tx=pair.txns||{},vol=pair.volume||{},chg=pair.priceChange||pair.price_change_percentage||{},liq=pair.liquidity||{};
+ const h24=tx.h24||{},pchg=chg.h24??chg.h24??0;
+ const created=pair.pairCreatedAt||a.pool_created_at;
+ const createdAt=typeof created==='number'?created:(created?Date.parse(created):0);
+ const address=b.address||a.base_token_address||'';
+ const network=pair.chainId||pair.networkId||'solana';
+ const dex=pair.dexId||pair.dex_id||source;
+ const name=b.name||a.name?.split(' / ')[0]||'Unknown token';
+ const symbol=b.symbol||'TOKEN';
+ const price=Number(pair.priceUsd||a.base_token_price_usd||0);
+ const item={id:network+':'+address+':'+(pair.pairAddress||a.address||''),name,symbol,address,network,dex,source,price,change:Number(pchg)||0,volume:Number(vol.h24??a.volume_usd?.h24??0)||0,liquidity:Number(liq.usd??a.reserve_in_usd??0)||0,mcap:Number(pair.marketCap||pair.fdv||a.market_cap_usd||a.fdv_usd||0)||0,txns:Number(h24.buys||0)+Number(h24.sells||0)||Number(tx.h24?.buys||0)+Number(tx.h24?.sells||0),createdAt,pairUrl:pair.url||'',image:pair.info?.imageUrl||pair.info?.image_url||'',boost:Number(pair.boosts?.active||0),};
+ item.score=discScore(item);return item;
+}
+function discUnique(items){const m=new Map();for(const c of items){if(!c.address)continue;let k=(c.network+':'+c.address).toLowerCase(),old=m.get(k);if(!old||c.volume>old.volume||c.liquidity>old.liquidity)m.set(k,{...old,...c,volume:Math.max(old?.volume||0,c.volume||0),liquidity:Math.max(old?.liquidity||0,c.liquidity||0),score:Math.max(old?.score||0,c.score||0)});}return [...m.values()]}
+async function discJson(url){const r=await fetch(url,{headers:{accept:'application/json'},cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);return r.json()}
+async function loadDiscovery(f){if(discoveryBusy)return;try{await _loadDiscovery(f)}catch(e){console.warn(e);document.querySelector('#discoverySummary').textContent='Live feeds temporarily unavailable. Tap Refresh to retry.'}finally{discoveryBusy=false}}
+async function _loadDiscovery(force=false){
+ if(discoveryBusy||(!force&&Date.now()-discoveryLastScan<75000))return;discoveryBusy=true;
+ const box=document.querySelector('#discoveryCards');if(!discoveryItems.length)box.innerHTML='<div class="discovery-loading">Scanning DexScreener and GeckoTerminal…</div>';
+ const jobs=await Promise.allSettled([
+  discJson(DISC_API+'/token-profiles/latest/v1'),
+  discJson(DISC_API+'/token-boosts/latest/v1'),
+  discJson(DISC_API+'/token-boosts/top/v1'),
+  discJson(GT_API+'/networks/trending_pools?page=1&duration=1h&include=base_token,quote_token,dex,network'),
+  discJson(GT_API+'/networks/new_pools?page=1&include=base_token,quote_token,dex,network')
+ ]);
+ let raw=[],profiles=[],boosts=[];
+ const val=i=>jobs[i].status==='fulfilled'?jobs[i].value:null;
+ profiles=Array.isArray(val(0))?val(0):[];boosts=[...(Array.isArray(val(1))?val(1):[]),...(Array.isArray(val(2))?val(2):[])];
+ const gtIncluded=[...(val(3)?.included||[]),...(val(4)?.included||[])];
+ const incMap=new Map(gtIncluded.map(x=>[x.id,x.attributes||{}]));
+ for(let i of [3,4]){let d=val(i);for(let pool of (d?.data||[])){let a=pool.attributes||{},rel=pool.relationships||{},baseId=rel.base_token?.data?.id,token=incMap.get(baseId)||{};raw.push(discNormalize({chainId:pool.id?.split('_')[0]||'solana',dexId:rel.dex?.data?.id||'GeckoTerminal',baseToken:{address:token.address||a.base_token_address,name:token.name||a.name?.split(' / ')[0],symbol:token.symbol},priceUsd:a.base_token_price_usd,volume:{h24:a.volume_usd?.h24},priceChange:a.price_change_percentage,liquidity:{usd:a.reserve_in_usd},marketCap:a.market_cap_usd||a.fdv_usd,pairCreatedAt:a.pool_created_at,pairAddress:a.address,url:'https://dexscreener.com/'+encodeURIComponent(pool.id?.split('_')[0]||'solana')+'/'+encodeURIComponent(a.address||''),txns:a.transactions,info:{imageUrl:token.image_url}},i===3?'GeckoTerminal Trending':'GeckoTerminal New'));}}
+ const refs=[...profiles,...boosts].filter(x=>x.chainId&&x.tokenAddress);
+ const grouped={};for(const x of refs){(grouped[x.chainId]??=new Set()).add(x.tokenAddress)}
+ const pairJobs=[];
+ for(const [chain,addresses] of Object.entries(grouped)){const arr=[...addresses].slice(0,30);if(arr.length)pairJobs.push(discJson(DISC_API+'/tokens/v1/'+encodeURIComponent(chain)+'/'+arr.map(encodeURIComponent).join(',')));}
+ const pairResults=await Promise.allSettled(pairJobs);
+ for(const r of pairResults)if(r.status==='fulfilled'&&Array.isArray(r.value))for(const p of r.value)raw.push(discNormalize(p,'DexScreener'));
+ discoveryItems=discUnique(raw).map(c=>({...c,score:discScore(c)}));
+ discoveryLastScan=Date.now();discoveryBusy=false;
+ document.querySelector('#discTracked').textContent=discoveryItems.length;
+ document.querySelector('#discNew').textContent=discoveryItems.filter(x=>x.source.includes('New')).length;
+ document.querySelector('#discVolume').textContent=discoveryItems.filter(x=>x.volume>100000).length;
+ document.querySelector('#discUpdated').textContent=new Date().toLocaleTimeString();
+ const ok=jobs.filter(x=>x.status==='fulfilled').length;
+ document.querySelector('#discoverySummary').textContent=discoveryItems.length?`${discoveryItems.length} tokens · ${ok}/5 feeds connected · auto refresh ~75s`:'Live feeds temporarily unavailable. Tap Refresh to retry.';
+ renderDiscovery();
+}
+function renderDiscovery(){
+ const sort=document.querySelector('#discoverySort').value;
+ let list=[...discoveryItems];
+ if(discoveryMode==='new')list=list.filter(c=>c.source.includes('New')||(c.createdAt&&Date.now()-c.createdAt<86400000));
+ if(discoveryMode==='volume')list=list.filter(c=>c.volume>0);
+ if(discoveryMode==='gainers')list=list.filter(c=>c.change>0).sort((a,b)=>b.change-a.change);
+ {const rxs={pump:/pump/i,raydium:/raydium/i,dex:/dexscreener/i,gecko:/gecko/i}[document.querySelector('#discoverySource').value];if(rxs)list=list.filter(c=>rxs.test(c.dex+' '+c.source))}
+ 
+ 
+ if(sort==='volume')list.sort((a,b)=>b.volume-a.volume);else if(sort==='change')list.sort((a,b)=>b.change-a.change);else if(sort==='age')list.sort((a,b)=>(b.createdAt||0)-(a.createdAt||0));else if(sort==='liquidity')list.sort((a,b)=>b.liquidity-a.liquidity);else if(sort==='mcap')list.sort((a,b)=>b.mcap-a.mcap);else list.sort((a,b)=>discoveryMode==='volume'?b.volume-a.volume:b.score-a.score);
+ const label={hot:'Hot right now',new:'Recently created pools',volume:'Highest 24h volume',gainers:'Biggest 24h gainers',pump:'Pump.fun / PumpSwap pools',raydium:'Raydium pools',dex:'DexScreener listings'}[discoveryMode];
+ document.querySelector('#discoverySummary').textContent=list.length?`${label} · ${list.length} results`:`${label} · No matching live pairs in current feed`;
+ document.querySelector('#discoveryCards').innerHTML=list.slice(0,40).map(c=>{
+  const sol=c.network==='solana'||/solana/i.test(c.network),trade=sol?'https://jup.ag/swap/SOL-'+encodeURIComponent(c.address):'';
+  const scan=c.pairUrl||('https://dexscreener.com/'+encodeURIComponent(c.network)+'/'+encodeURIComponent(c.address));
+  const age=discAge(c.createdAt),change=Number(c.change)||0;
+  return `<article class="discovery-card"><div class="discovery-token">${c.image?`<img src="${esc(safeUrl(c.image))}" loading="lazy" onerror="this.style.display='none'">`:`<div class="disc-avatar">${esc((c.symbol||'?').slice(0,2))}</div>`}<div style="min-width:0"><b>${esc(c.name)} <span style="color:#aaa596">${esc(c.symbol)}</span></b><small>${esc(c.network)} · ${esc(c.dex)} · ${age}</small></div><span class="disc-score">${c.score}/99</span></div><div class="disc-metrics"><div><small>Price</small><b>${c.price?discNum(c.price):'—'}</b></div><div><small>24h Change</small><b class="${discClass(change)}">${discPct(change)}</b></div><div><small>24h Volume</small><b>${discNum(c.volume)}</b></div><div><small>Liquidity</small><b>${discNum(c.liquidity)}</b></div><div><small>Market Cap / FDV</small><b>${discNum(c.mcap)}</b></div><div><small>24h Trades</small><b>${(c.txns||0).toLocaleString()}</b></div></div><div class="disc-tags"><span class="disc-tag">Score ${c.score}</span><span class="disc-tag">${esc(c.source)}</span>${c.boost?`<span class="disc-tag">${c.boost} boosts</span>`:''}</div><div class="disc-links"><a href="${esc(safeUrl(scan))}" target="_blank" rel="noopener noreferrer">Chart ↗</a>${trade?`<a class="secondary" href="${trade}" target="_blank" rel="noopener noreferrer">Jupiter Swap ↗</a>`:''}${sol?`<a class="secondary" href="https://solscan.io/token/${encodeURIComponent(c.address)}" target="_blank" rel="noopener noreferrer">Explorer ↗</a>`:''}</div></article>`;
+ }).join('')||'<div class="discovery-empty">No coins match this tab right now. Try another tab or refresh the live feeds.</div>';
+}
+document.querySelector('#discoverySource').addEventListener('change',renderDiscovery);
+document.querySelector('#discoverySort').addEventListener('change',renderDiscovery);
+document.querySelector('#discoveryRefresh').addEventListener('click',()=>loadDiscovery(true));
+
+updateWalletUI();renderSiteLinks();renderCommunityCoins();renderFeed();load();setInterval(load,300000);loadDiscovery(true);setInterval(()=>loadDiscovery(false),75000);
+</script>
+</body></html>
